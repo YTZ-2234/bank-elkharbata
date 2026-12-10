@@ -378,6 +378,18 @@ body.inarena{overflow:hidden}
 @keyframes kcrA{0%{opacity:0;transform:translate(-50%,-50%) scaleX(0)}30%{opacity:1;transform:translate(-50%,-50%) scaleX(1)}55%{opacity:.35}75%{opacity:.95}100%{opacity:0;transform:translate(-50%,-50%) scaleX(1.06)}}
 .kshk{animation:kshk .5s linear}.kshk2{animation:kshk .9s linear}
 @keyframes kshk{0%,100%{transform:none}15%{transform:translate(4px,-3px)}30%{transform:translate(-4px,3px)}45%{transform:translate(3px,2px)}60%{transform:translate(-3px,-2px)}80%{transform:translate(2px,1px)}}
+#pch{position:fixed;left:0;right:0;bottom:0;z-index:59;max-height:72vh;display:flex;flex-direction:column;background:linear-gradient(#141a26,#0b0e15);border-top:1px solid #6fa8ff55;border-radius:18px 18px 0 0;box-shadow:0 -10px 40px #000;padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+.pchh{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;color:#cfe0ff}
+.pchl{flex:1;overflow:auto;min-height:110px;max-height:40vh;display:flex;flex-direction:column;gap:6px;padding:4px}
+.pchl small{display:block;font-size:11px;font-weight:700;margin-bottom:2px}
+.pco{align-self:flex-start;max-width:80%;background:#232a38;color:#eee;padding:6px 10px;border-radius:12px 12px 12px 4px;font-size:14px;overflow-wrap:anywhere}
+.pcm{align-self:flex-end;max-width:80%;background:#2b4f8f;color:#fff;padding:6px 10px;border-radius:12px 12px 4px 12px;font-size:14px;overflow-wrap:anywhere}
+.pcq{display:flex;gap:5px;overflow-x:auto;padding:6px 0 2px;scrollbar-width:none}
+.pcq .b{flex:0 0 auto;white-space:nowrap;padding:4px 10px;font-size:13px}
+#pct{position:fixed;top:calc(54px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:58;max-width:88vw;background:#1b2333ee;border:1px solid #6fa8ff66;color:#eee;padding:7px 12px;border-radius:12px;font-size:13px;box-shadow:0 6px 20px #0008;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:opacity .35s,transform .35s;cursor:pointer}
+#pct.out{opacity:0;transform:translate(-50%,-10px)}
+#pcb{position:relative}
+#pcbn{position:absolute;top:1px;right:1px;min-width:15px;height:15px;border-radius:8px;background:#e5484d;color:#fff;font-size:10px;font-style:normal;line-height:15px;padding:0 3px;font-weight:700}
 #kch{position:fixed;left:0;right:0;bottom:0;z-index:59;max-height:70vh;display:flex;flex-direction:column;background:linear-gradient(#1c140a,#0c0906);border-top:1px solid #ffd27a55;border-radius:18px 18px 0 0;box-shadow:0 -10px 40px #000;padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
 .kchh{display:flex;align-items:center;justify-content:space-between;color:#ffd27a;margin-bottom:6px}
 .kchl{flex:1;overflow:auto;min-height:120px;max-height:46vh;display:flex;flex-direction:column;gap:6px;padding:4px}
@@ -385,6 +397,107 @@ body.inarena{overflow:hidden}
 .kkg{align-self:flex-end;max-width:86%;background:linear-gradient(#3a2a10,#24180a);color:#ffd98a;padding:8px 11px;border-radius:12px 12px 4px 12px;font-size:15px;line-height:1.6;font-family:'El Messiri','Amiri',serif;border:1px solid #ffd27a33}
 .kchf{display:flex;gap:6px;margin-top:8px}.kchf input{flex:1;font:inherit;font-size:16px;padding:10px 12px;border-radius:12px;border:1px solid #ffd27a44;background:#0b0906;color:#fff}
 .kchn{margin:4px 0 0;font-size:11px;color:#8a7a5a;text-align:center}.kgtb{margin-top:5px;background:linear-gradient(#3a2a10,#1a1208)!important;color:#ffd27a!important;border:1px solid #ffd27a55!important}
+
+/* ===================== ✨ التصميم الجديد v3: «ليل القاهرة» — موبايل أولًا ===================== */
+:root[data-v3="1"]{--bg:#0a0d15;--card:rgba(25,30,44,.78);--card2:rgba(34,40,58,.85);--hair:rgba(255,255,255,.08);--fg:#f1ece2;--mut:#98a0b3;--ac:#f0c46c;--ac2:#c9973f;--gold:linear-gradient(180deg,#ffe0a0 0%,#f0c46c 45%,#c9973f 100%);--neon:#ff5d9e;--neon2:#4fd4ff;--glass:blur(14px) saturate(1.3)}
+[data-v3="1"] body{background:
+ radial-gradient(120% 60% at 50% 0%,#1b2340 0%,rgba(27,35,64,0) 60%),
+ radial-gradient(60% 30% at 85% 105%,rgba(255,93,158,.10),transparent 70%),
+ radial-gradient(60% 30% at 10% 105%,rgba(79,212,255,.08),transparent 70%),#0a0d15;background-attachment:fixed;font-family:'Readex Pro',Cairo,Tahoma,sans-serif}
+/* سما فيها نجوم + سكايلاين القاهرة تحت */
+[data-v3="1"] body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.55;background-image:radial-gradient(1px 1px at 12% 18%,#fff8,transparent),radial-gradient(1px 1px at 33% 8%,#fff6,transparent),radial-gradient(1.4px 1.4px at 71% 14%,#fff9,transparent),radial-gradient(1px 1px at 88% 30%,#fff5,transparent),radial-gradient(1px 1px at 52% 26%,#fff4,transparent),radial-gradient(1.2px 1.2px at 23% 38%,#fff5,transparent),radial-gradient(1px 1px at 93% 6%,#fff7,transparent)}
+[data-v3="1"] body::after{content:"";position:fixed;left:0;right:0;bottom:0;height:120px;pointer-events:none;z-index:0;opacity:.32;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 120' preserveAspectRatio='none'><path fill='%23151b2c' d='M0 120V86h14V70h10v16h12V58h6V40h4v18h8v28h16V64h18v22h8V50l8-12 8 12v36h10V72h14V30h3V14h2v16h3v42h14v14h10V60h22v26h8V44h4l4-10 4 10h4v42h12V66h16v20h10V54h8V36h2V22h2v14h2v18h8v32h12V70h18v16h10V58h14v28h10V48h6v-8h4v8h6v38h14V68h16v52Z'/><g fill='%23f0c46c' opacity='.55'><rect x='60' y='70' width='2' height='2'/><rect x='66' y='76' width='2' height='2'/><rect x='118' y='40' width='2' height='2'/><rect x='118' y='50' width='2' height='2'/><rect x='182' y='64' width='2' height='2'/><rect x='246' y='60' width='2' height='2'/><rect x='252' y='44' width='2' height='2'/><rect x='300' y='74' width='2' height='2'/><rect x='336' y='56' width='2' height='2'/></g></svg>") bottom/100% 100% no-repeat}
+[data-v3="1"] #app{position:relative;z-index:1}
+[data-v3="1"] .logo,[data-v3="1"] .lg1{font-family:'El Messiri','Readex Pro',sans-serif;background:var(--gold);-webkit-background-clip:text;background-clip:text;color:transparent!important;text-shadow:none;filter:drop-shadow(0 2px 12px rgba(240,196,108,.25))}
+[data-v3="1"] .logo{font-size:46px;letter-spacing:.5px}
+[data-v3="1"] .card,[data-v3="1"] .box,[data-v3="1"] .md>div,[data-v3="1"] .mdl{background:var(--card);-webkit-backdrop-filter:var(--glass);backdrop-filter:var(--glass);border:1px solid var(--hair);border-radius:20px;box-shadow:0 1px 0 rgba(255,255,255,.05) inset,0 18px 40px rgba(0,0,0,.35)}
+[data-v3="1"] input{background:rgba(10,13,21,.7)!important;border:1px solid var(--hair)!important;border-radius:14px!important;min-height:48px;font-size:16px!important}
+/* الأزرار */
+[data-v3="1"] .b{min-height:48px;border-radius:14px;font-weight:700;background:var(--gold);color:#241806;box-shadow:0 1px 0 rgba(255,255,255,.55) inset,0 8px 22px rgba(240,196,108,.22);border:0;transition:transform .12s,filter .12s}
+[data-v3="1"] .b:active{transform:scale(.97);filter:brightness(.95)}
+[data-v3="1"] .b.g{background:rgba(255,255,255,.06);color:var(--fg);box-shadow:inset 0 0 0 1px rgba(240,196,108,.35)}
+[data-v3="1"] .b[disabled]{opacity:.38;filter:grayscale(.4)}
+[data-v3="1"] .b.roll{min-height:60px;font-size:20px;border-radius:18px;position:relative;overflow:hidden}
+[data-v3="1"] .b.roll::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.55) 48%,transparent 66%);transform:translateX(-120%);animation:v3shine 2.8s ease-in-out infinite}
+@keyframes v3shine{0%,55%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
+/* الهيدر */
+[data-v3="1"] .hd{background:linear-gradient(180deg,rgba(10,13,21,.95) 60%,rgba(10,13,21,0));padding:calc(6px + env(safe-area-inset-top)) 2px 6px}
+[data-v3="1"] .hd .ib button,[data-v3="1"] .hd .chs>*{background:rgba(255,255,255,.06)!important;border:1px solid var(--hair)!important;border-radius:12px!important}
+/* اللاعيبة: صف واحد بيتسحب بدل مربعات كبيرة — يدّي مكان أكبر للوحة */
+[data-v3="1"] .strip{display:flex!important;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px 2px 8px;scroll-snap-type:x proximity}
+[data-v3="1"] .strip::-webkit-scrollbar{display:none}
+[data-v3="1"] .pp{flex:1 1 0;min-width:78px;max-width:160px;scroll-snap-align:start;border-radius:14px;padding:5px 8px;background:var(--card);border:1px solid var(--hair);-webkit-backdrop-filter:var(--glass);backdrop-filter:var(--glass)}
+[data-v3="1"] .pp .nm{font-size:12.5px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+[data-v3="1"] .pp .cs{font-size:12px;font-weight:600;color:var(--ac)}
+[data-v3="1"] .pp.on{border-color:transparent;box-shadow:0 0 0 1.5px var(--ac),0 0 18px rgba(240,196,108,.35);background:linear-gradient(180deg,rgba(240,196,108,.16),rgba(25,30,44,.85))}
+[data-v3="1"] .pp.on::after{content:"";position:absolute;top:4px;left:5px;width:7px;height:7px;border-radius:50%;background:var(--ac);box-shadow:0 0 8px var(--ac);animation:v3pulse 1.2s ease-in-out infinite}
+@keyframes v3pulse{50%{opacity:.25;transform:scale(.7)}}
+[data-v3="1"] .pp.out{opacity:.4}
+/* اللوحة */
+[data-v3="1"] .bd{background:linear-gradient(160deg,#141a2a,#0b0f19);padding:4px;gap:2.5px;border-radius:18px;box-shadow:0 0 0 1px rgba(240,196,108,.35),0 0 30px rgba(240,196,108,.10),0 22px 50px rgba(0,0,0,.55);grid-template-columns:1.22fr repeat(9,minmax(0,1fr)) 1.22fr;grid-template-rows:1.22fr repeat(9,minmax(0,1fr)) 1.22fr}
+[data-v3="1"][data-big="1"] .bd{grid-template-columns:1.22fr repeat(11,minmax(0,1fr)) 1.22fr;grid-template-rows:1.22fr repeat(11,minmax(0,1fr)) 1.22fr}
+[data-v3="1"] .c{--cf:.0236;background:linear-gradient(180deg,#232a3b,#1a2030);color:#f3eee4;border-radius:6px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.05),inset 0 -6px 10px rgba(0,0,0,.18)}
+[data-v3="1"] .c .n{font-weight:700;letter-spacing:-.1px;text-shadow:0 1px 2px rgba(0,0,0,.55)}
+[data-v3="1"] .c .bar{height:12%;min-height:4px;margin:0;border-radius:6px 6px 0 0;box-shadow:0 2px 8px -2px currentColor;background-image:linear-gradient(180deg,rgba(255,255,255,.35),rgba(255,255,255,0))!important}
+[data-v3="1"] .c .pr{color:#ffd88a;font-weight:700;font-size:.86em;margin:0 auto 2px;padding:0 3px;border-radius:5px;background:rgba(0,0,0,.28)}
+[data-v3="1"] .c .pr.rn{color:#8df0b8}
+[data-v3="1"] .c.sp{background:radial-gradient(circle at 50% 30%,#2a3147,#1a2030)}
+[data-v3="1"] .c.sp .ic{filter:drop-shadow(0 2px 4px rgba(0,0,0,.5))}
+[data-v3="1"] .c.cr{background:radial-gradient(circle at 50% 35%,#323a54,#1b2132);box-shadow:inset 0 0 0 1px rgba(240,196,108,.28)}
+[data-v3="1"] .c.ow{background:linear-gradient(180deg,color-mix(in srgb,var(--oc) 30%,#232a3b),color-mix(in srgb,var(--oc) 14%,#171c29));box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--oc) 85%,transparent),0 0 10px -2px color-mix(in srgb,var(--oc) 60%,transparent)}
+[data-v3="1"] .c.mgd{filter:saturate(.3) brightness(.7)}
+/* سوق العقارات على اللوحة */
+[data-v3="1"] .c.sp.mk1{background:radial-gradient(circle at 50% 30%,#3b2f1a,#1d1a14);box-shadow:inset 0 0 0 1px rgba(240,196,108,.55),0 0 12px rgba(240,196,108,.25)}
+/* المباني */
+.c .bld{position:absolute;top:0;right:0;width:62%;max-width:34px;z-index:3;pointer-events:none;filter:drop-shadow(0 2px 3px rgba(0,0,0,.75)) drop-shadow(0 0 4px color-mix(in srgb,var(--oc) 60%,transparent));line-height:0}
+.c.hb .n{padding-top:34%}
+.c .bld svg{width:100%;height:auto;display:block}
+.c .bld.l5{width:52%;top:-2px}
+.c .bld .blk{animation:v3pulse 1.4s infinite}
+.c .bld{animation:v3rise .5s cubic-bezier(.2,1.4,.4,1)}
+@keyframes v3rise{from{transform:translateY(40%) scaleY(.3);opacity:0}}
+/* وسط اللوحة */
+[data-v3="1"] .mid{background:
+ repeating-conic-gradient(from 45deg,rgba(240,196,108,.035) 0 25%,transparent 0 50%) 0 0/22px 22px,
+ radial-gradient(circle at 50% 40%,#202842,#111625 75%);border-radius:14px;box-shadow:inset 0 0 0 1px rgba(240,196,108,.15),inset 0 0 40px rgba(0,0,0,.5)}
+[data-v3="1"] .mid .lg1{font-size:calc(var(--bs)*.068)}
+[data-v3="1"] .sd{background:linear-gradient(145deg,#fff,#e8e1d3)!important;box-shadow:0 6px 14px rgba(0,0,0,.5),inset 0 -3px 0 rgba(0,0,0,.12)!important;border-radius:22%!important}
+[data-v3="1"] .sd i{background:#b8282f!important}
+/* الدوك تحت */
+[data-v3="1"] .dock{background:rgba(16,20,31,.86);-webkit-backdrop-filter:var(--glass);backdrop-filter:var(--glass);border-top:1px solid rgba(240,196,108,.25);border-radius:24px 24px 0 0;box-shadow:0 -14px 40px rgba(0,0,0,.55);padding:12px 14px calc(6px + env(safe-area-inset-bottom))}
+[data-v3="1"] .dock::before{content:"";display:block;width:38px;height:4px;border-radius:4px;background:rgba(255,255,255,.18);margin:-4px auto 8px}
+[data-v3="1"] .dock .tn{font-size:16px;font-weight:700}
+[data-v3="1"] .qr{border-top:1px solid var(--hair)}
+[data-v3="1"] .fb{color:#a9b0c2;font-size:11px;font-weight:600;border-radius:12px}
+[data-v3="1"] .fb i{font-size:21px;font-style:normal;filter:drop-shadow(0 2px 4px rgba(0,0,0,.4))}
+[data-v3="1"] .fb:active{background:rgba(240,196,108,.12)}
+/* الصفحة الرئيسية */
+[data-v3="1"] .modes{background:rgba(255,255,255,.05);border:1px solid var(--hair);border-radius:16px;padding:4px}
+[data-v3="1"] .modes button.on{background:var(--gold)!important;color:#241806!important;box-shadow:0 6px 16px rgba(240,196,108,.25)}
+/* القوايم والنوافذ */
+[data-v3="1"] .md{background:rgba(4,6,12,.62);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+[data-v3="1"] h2,[data-v3="1"] h3{color:#f3d79a}
+[data-v3="1"] .ch button.on,[data-v3="1"] .chs button.on{background:var(--gold)!important;color:#241806!important}
+
+[data-v3="1"] .pp{display:grid!important;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto;column-gap:4px;padding:5px 6px}
+[data-v3="1"] .pp .av{grid-row:1/3;width:24px}
+[data-v3="1"] .pp .cs{white-space:nowrap;overflow:visible!important;text-overflow:clip!important;font-size:11.5px;letter-spacing:-.2px}
+[data-v3="1"] .pp .nm{font-size:12px}
+[data-v3="1"] .c.sdc .bld{width:34%;max-width:none;height:82%;top:10%;right:2px}
+[data-v3="1"] .c.sdc .bld svg{height:100%;width:100%}
+[data-v3="1"] .c.sdc.hb .n{padding-top:0;padding-left:0;padding-right:34%}
+.mid .mapn{font-size:calc(var(--bs)*.03);font-weight:700;color:var(--mut,#98a0b3);margin-top:-2px;letter-spacing:.3px}
+.lvi{--oc:#e8b96a;display:inline-block;width:18px;height:18px;vertical-align:-4px;line-height:0}.lvi svg{width:100%;height:100%}
+/* 🏬 قايمة سوق العقارات (كل التصميمات) */
+.mkl{max-height:min(30vh,250px);overflow:auto;display:flex;flex-direction:column;gap:9px;margin:8px 0 10px;padding:2px}
+.mkg>b{display:flex;align-items:center;gap:6px;font-size:13px;margin-bottom:5px}
+.mkg>b::before{content:"";width:12px;height:12px;border-radius:4px;background:var(--gc);box-shadow:0 0 8px var(--gc)}
+.mkr{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:6px}
+.mkb{display:flex;flex-direction:column;align-items:flex-start;gap:1px;padding:8px 10px;border-radius:12px;border:1px solid color-mix(in srgb,var(--gc) 55%,transparent);background:linear-gradient(180deg,color-mix(in srgb,var(--gc) 22%,rgba(255,255,255,.03)),rgba(255,255,255,.02));color:inherit;font:inherit;font-size:13.5px;font-weight:700;text-align:right;cursor:pointer;min-height:48px}
+.mkb small{font-size:12px;font-weight:600;color:var(--ac,#f0c46c)}
+.mkb[disabled]{opacity:.35}
+.mkb:active{transform:scale(.97)}
+
 </style>
 </head><body>
 <div id="app"></div><div id="spl"><div class="st"></div></div><div id="fx"></div><div id="ban"></div><div id="toast"></div>
@@ -398,8 +511,10 @@ const sleep=ms=>new Promise(r=>setTimeout(r,ms*(PF.anim==='fast'?.45:1)));
 const ANOFF=()=>PF.anim==='off'||PF.lite;
 
 // ================= تفضيلات الجهاز (مش بتأثر على باقي اللاعبين) =================
-const PF0={tips:1,gm:'normal',skin:'classic',lite:0,zb:0,pinch:1,theme:'dark',big:0,cam:'all',t3:0,snd:1,vib:1,anim:'normal',wake:1,fit:1};
+const PF0={tips:1,gm:'normal',skin:'v3',lite:0,zb:0,pinch:1,theme:'dark',big:0,cam:'all',t3:0,snd:1,vib:1,anim:'normal',wake:1,fit:1};
 let PF=Object.assign({},PF0);try{Object.assign(PF,JSON.parse(localStorage.getItem('bkpf3')||'{}'))}catch(e){}
+if(!PF.v3m){PF.v3m=1;PF.skin='v3';try{localStorage.setItem('bkpf3',JSON.stringify(PF))}catch(e){}} // التصميم الجديد بقى الأساسي (مرة واحدة)
+const NEO=()=>PF.skin==='neo'||PF.skin==='v3';
 function setPF(k,v){PF[k]=v;if(k==='pinch'&&!v||k==='zb'&&!v&&!PF.pinch)UZ=null;try{localStorage.setItem('bkpf3',JSON.stringify(PF))}catch(e){}CAM=null;render()}
 const vib=p=>{if(!PF.vib)return;try{navigator.vibrate&&navigator.vibrate(p)}catch(e){}};
 
@@ -459,10 +574,36 @@ const SGVB=[
  ['مملكة السيف','#9a8a5a',['ساحة المبارزة','قاعة الأبطال','عرش السيف']],
  ['الحصن الأبيض','#b9bcc8',['البوابة العظيمة','قلعة النجم','القلب الأبيض']]];
 const SPROJ=[['برج المراقبة','🗼'],['المرسى المهجور','⚓'],['الجسر المكسور','🌉']],SUTL=[['نبع الضوء','✨'],['نبع الظل','🌑'],['نبع النار','🔥']];
+
+// ================= الخرايط (الطور العادي) =================
+// كل خريطة ليها أماكنها وأسعارها: مجموعات لوحة صغيرة (8×3) ولوحة كبيرة (12: 3,3,2,2,3,2,3,2,3,3,3,3)
+const PAL8=['#a1785a','#7fb2d4','#d8bb4c','#e0905a','#4d86c9','#3aaea4','#957bd0','#c25a6a'];
+const PAL12=['#a1785a','#7fb2d4','#cf8db0','#e7a35d','#d8bb4c','#d46f6f','#c98a4b','#8fc46a','#4d86c9','#3aaea4','#957bd0','#b04a5c'];
+const mkG=(pal,a)=>a.map((g,i)=>[g[0],pal[i],g[1]]);
+const scP=(P,k,top)=>P.map((r,i)=>r.map(v=>r10(v*k*(1+(top||0)*i/(P.length-1)))));
+const MAPS={
+ egypt:{n:'🇪🇬 محافظات مصر',w:'محافظة',s:null,b:null},
+ cairo:{n:'🏙 أحياء القاهرة',w:'حي',k:1,top:.18,
+  s:[['شبرا',['روض الفرج','شبرا مصر','الساحل']],['إمبابة',['الوراق','إمبابة','الكيت كات']],['عين شمس',['المطرية','عين شمس','الألف مسكن']],['حلوان',['طره','المعصرة','حلوان']],['فيصل والهرم',['الطالبية','فيصل','الهرم']],['مدينة نصر',['الحي العاشر','عباس العقاد','مكرم عبيد']],['التجمع',['الرحاب','مدينتي','التسعين']],['الزمالك',['جاردن سيتي','المعادي','الزمالك']]],
+  b:[['شبرا',['روض الفرج','شبرا مصر','الساحل']],['إمبابة',['الوراق','إمبابة','الكيت كات']],['بولاق',['السبتية','بولاق أبو العلا']],['السيدة زينب',['الخليفة','السيدة زينب']],['عين شمس',['المطرية','عين شمس','الألف مسكن']],['حلوان',['المعصرة','حلوان']],['فيصل والهرم',['الطالبية','فيصل','الهرم']],['أكتوبر',['الحصري','الحي المتميز']],['مدينة نصر',['الحي العاشر','عباس العقاد','مكرم عبيد']],['مصر الجديدة',['الكوربة','روكسي','الميريلاند']],['التجمع',['الرحاب','مدينتي','التسعين']],['الزمالك',['جاردن سيتي','المعادي','الزمالك']]],
+  pj:[['مترو الأنفاق','🚇'],['المونوريل','🚝'],['أوبر','🚕']],ut:[['شركة الكهربا','⚡'],['شركة المية','🚰'],['شركة الغاز','🔥']]},
+ alex:{n:'🌊 إسكندرية والساحل',w:'منطقة',k:.9,top:.3,
+  s:[['الورديان',['المكس','القباري','الورديان']],['العجمي',['الهانوفيل','البيطاش','العجمي']],['محرم بك',['كرموز','غربال','محرم بك']],['بحري',['المنشية','الأنفوشي','بحري']],['سيدي جابر',['كليوباترا','سبورتنج','سيدي جابر']],['سموحة',['فيكتوريا','جليم','سموحة']],['المنتزه',['ميامي','المندرة','المنتزه']],['الساحل الشمالي',['سيدي عبد الرحمن','العلمين الجديدة','مراسي']]],
+  b:[['الورديان',['المكس','القباري','الورديان']],['العجمي',['الهانوفيل','البيطاش','العجمي']],['أبو قير',['المعمورة','أبو قير']],['برج العرب',['الحمام','برج العرب']],['محرم بك',['كرموز','غربال','محرم بك']],['بحري',['المنشية','الأنفوشي']],['سيدي جابر',['كليوباترا','سبورتنج','سيدي جابر']],['رشدي',['ستانلي','رشدي']],['سموحة',['فيكتوريا','جليم','سموحة']],['المنتزه',['ميامي','المندرة','المنتزه']],['الساحل',['مارينا','سيدي عبد الرحمن','العلمين الجديدة']],['الساحل الراقي',['هاسيندا','ماونتن فيو','مراسي']]],
+  pj:[['ترام الرمل','🚋'],['الحنطور','🐴'],['اليخت','⛵']],ut:[['شركة الكهربا','⚡'],['شركة المية','🚰'],['شركة الغاز','🔥']]},
+ arab:{n:'🌍 العالم العربي',w:'دولة',k:1.15,top:.12,
+  s:[['الأردن',['العقبة','البتراء','عمّان']],['تونس',['سوسة','الحمامات','تونس']],['المغرب',['الرباط','مراكش','الدار البيضاء']],['لبنان',['طرابلس','جونيه','بيروت']],['عُمان',['نزوى','صلالة','مسقط']],['السعودية',['الدمام','جدة','الرياض']],['قطر',['الوكرة','لوسيل','الدوحة']],['الإمارات',['الشارقة','أبوظبي','دبي']]],
+  b:[['الأردن',['العقبة','البتراء','عمّان']],['تونس',['سوسة','الحمامات','تونس']],['الجزائر',['وهران','الجزائر']],['البحرين',['المحرق','المنامة']],['المغرب',['الرباط','مراكش','الدار البيضاء']],['الكويت',['الجهراء','الكويت']],['لبنان',['طرابلس','جونيه','بيروت']],['عُمان',['صلالة','مسقط']],['مصر',['الأقصر','الإسكندرية','القاهرة']],['السعودية',['الدمام','جدة','الرياض']],['قطر',['الوكرة','لوسيل','الدوحة']],['الإمارات',['الشارقة','أبوظبي','دبي']]],
+  pj:[['الخطوط الجوية','✈️'],['القطار السريع','🚄'],['السفن','🚢']],ut:[['شركة البترول','🛢'],['شركة الكهربا','⚡'],['تحلية المية','🚰']]}};
+const mapOf=s=>(s&&s.cfg&&MAPS[s.cfg.map])?s.cfg.map:'egypt';
+let BMP='egypt';
 let BM='',BMD='',SPM=false,GV,GC,PR,LY,N,T,POS,FI,JI,SIDE;
 // في طور التعويذة: 3 خانات تعويذة (بدل اليانصيب/الضريبة وسوقين)
 const spLY=(ly,big)=>{let mc=0;return ly.map(v=>{if(v==='m'){mc++;return (big?(mc===2||mc===4):mc===2)?'n':v}return (v==='l'||v==='v')?'n':v})};
-function buildBoard(m,md){m=m==='big'?'big':'small';md=md==='spell'?'spell':'normal';if(m===BM&&md===BMD)return;BM=m;BMD=md;SPM=md==='spell';const big=m==='big';GV=SPM?(big?SGVB:SGVS):(big?GVB:GVS);const PJL=SPM?SPROJ:PROJ,UTLL=SPM?SUTL:UTL;try{setLabels(SPM)}catch(e){}PR=big?PRB:PRS;LY=SPM?spLY(big?LYB:LYS,big):(big?LYB:LYS);N=LY.length;SIDE=N/4;
+const xLY=ly=>{let mc=0;return ly.map(v=>{if(v==='m'){mc++;return (mc===1||mc===3)?'x':v}return v})};
+function buildBoard(m,md,mp){m=m==='big'?'big':'small';md=md==='spell'?'spell':'normal';mp=md==='spell'||!MAPS[mp]?'egypt':mp;if(m===BM&&md===BMD&&mp===BMP)return;BM=m;BMD=md;BMP=mp;SPM=md==='spell';const big=m==='big',MP=MAPS[mp];
+ GV=SPM?(big?SGVB:SGVS):mp==='egypt'?(big?GVB:GVS):mkG(big?PAL12:PAL8,big?MP.b:MP.s);const PJL=SPM?SPROJ:(MP.pj||PROJ),UTLL=SPM?SUTL:(MP.ut||UTL);try{setLabels(SPM)}catch(e){}
+ PR=SPM||mp==='egypt'?(big?PRB:PRS):scP(big?PRB:PRS,MP.k,MP.top);LY=SPM?spLY(big?LYB:LYS,big):xLY(big?LYB:LYS);N=LY.length;SIDE=N/4;
  GC=[...GV.map(g=>g[1]),'#8a93a8','#6f7f9e'];const cnt=Array(GV.length).fill(0);let pj=0,ut=0;
  T=LY.map(v=>{if(typeof v==='number'){const q=cnt[v]++;return{k:'p',g:v,q,n:GV[v][2][q],p:PR[v][q],two:GV[v][2].length===2}}
   if(v==='u'){const x=PJL[pj++];return{k:'p',g:GV.length,pj:1,sc:1,n:x[0],ic:x[1],p:PJP}}
@@ -470,14 +611,14 @@ function buildBoard(m,md){m=m==='big'?'big':'small';md=md==='spell'?'spell':'nor
  POS=T.map((_,i)=>i<SIDE?[0,i]:i<2*SIDE?[i-SIDE,SIDE]:i<3*SIDE?[SIDE,3*SIDE-i]:[4*SIDE-i,0]);
  FI=T.findIndex(x=>x.k==='f');JI=T.findIndex(x=>x.k==='j');try{CAM=null;UZ=null;HP={}}catch(e){}}
 buildBoard('small');
-const syncBoard=()=>{if(S&&S.bm)buildBoard(S.bm,S.cfg&&S.cfg.mode);else if(S&&S.cfg)buildBoard(BM||'small',S.cfg.mode);else buildBoard(BM||'small',PF.gm)};
-const gname=t=>SPM?(t.pj?'موقع':t.ut?'نبع':'منطقة '+GV[t.g][0]):(t.pj?'مشروع':t.ut?'شركة':'محافظة '+GV[t.g][0]);
+const syncBoard=()=>{if(S&&S.bm)buildBoard(S.bm,S.cfg&&S.cfg.mode,mapOf(S));else if(S&&S.cfg)buildBoard(BM||'small',S.cfg.mode,mapOf(S));else buildBoard(BM||'small',PF.gm,'egypt')};
+const gname=t=>SPM?(t.pj?'موقع':t.ut?'نبع':'منطقة '+GV[t.g][0]):(t.pj?'مشروع':t.ut?'شركة':(MAPS[BMP].w||'محافظة')+' '+GV[t.g][0]);
 const W=k=>({rent:SPM?'الجزية':'الإيجار',cur:SPM?'💠':'💵',gov:SPM?'المنطقة':'المحافظة',house:SPM?'مبنى':'بيت',hotel:SPM?'القلعة العظمى':'الفندق'})[k];
 const baseR=(t,l)=>r10(T[t].p*RM[l]*(T[t].two?1.25:1));
 const LAKE='<svg class=lake viewBox="0 0 40 40"><ellipse cx="20" cy="29" rx="19.5" ry="9.5" fill="#e4c98e"/><ellipse cx="21" cy="30" rx="13.5" ry="6.2" fill="#2f86c2"/><ellipse cx="21" cy="29.5" rx="10.5" ry="4.4" fill="#5fb3e4"/><path d="M15 30q2.5-1.4 5 0M23 32q2.5-1.4 5 0" stroke="#fff" stroke-width="1" fill="none" opacity=".8"/><path d="M8 30q-1-9 2.5-18" stroke="#8a5a2b" stroke-width="2.2" fill="none" stroke-linecap="round"/><g fill="#2f9e4a"><path d="M10.5 12q-6-2-9 3 5-2 9-2z"/><path d="M10.5 12q-3-6-8-5 4 1 7.5 6z"/><path d="M10.5 12q2-6 8-6-4 2-7 7z"/><path d="M10.5 12q6-1 8.5 4-4-2.5-8.5-3z"/></g><circle cx="10.6" cy="13.2" r="1.3" fill="#7a4a1a"/><path d="M31 29q1.5-7-1-14" stroke="#8a5a2b" stroke-width="1.9" fill="none" stroke-linecap="round"/><g fill="#3fb35a"><path d="M30 15q-5-1.5-7.5 2.5 4-1.6 7.5-1.5z"/><path d="M30 15q-2-5-6.5-4.5 3.5 1 6 5.5z"/><path d="M30 15q2-5 7-4.5-3.5 1.5-6 5.5z"/><path d="M30 15q5-.5 7 3.5-3.5-2-7-2.5z"/></g><circle cx="30.1" cy="16" r="1.1" fill="#7a4a1a"/></svg>';
 const IC={s:'🏁',m:'🛍',f:'🚨',j:'🔒',g:'🚦',l:'🎟',v:'💡',z:'🥫',e:'🎁',k:LAKE};
 const LB={s:'البداية',m:'السوق',f:'كمين المرور',j:'سجن منصور',g:'روح المرور',l:'اليانصيب',v:'فاتورة النور',z:'الحاج بثيوني',e:'العيدية',k:'واحة سيوة'};
-IC.n='🌑';LB.n='التعويذة';const IC0=Object.assign({},IC),LB0=Object.assign({},LB);
+IC.n='🌑';LB.n='التعويذة';IC.x='🏬';LB.x='سوق العقارات';const IC0=Object.assign({},IC),LB0=Object.assign({},LB);
 const SEA='<svg class="lake sea" viewBox="0 0 40 40"><defs><clipPath id=seac><rect x="3" y="5" width="34" height="31" rx="9"/></clipPath></defs><rect x="3" y="5" width="34" height="31" rx="9" fill="#04060b" stroke="#2a3550" stroke-width=".8"/><circle class=moon cx="27" cy="13" r="4.2" fill="#c23a4e"/><g clip-path="url(#seac)"><path class=w1 d="M-14 21q4-3 8 0t8 0 8 0 8 0 8 0 8 0 8 0 8 0V40H-14Z" fill="#13283b"/><ellipse class=ref cx="27" cy="24" rx="3.4" ry=".9" fill="#c23a4e" opacity=".45"/><path class=w2 d="M-14 26q4-3 8 0t8 0 8 0 8 0 8 0 8 0 8 0 8 0V40H-14Z" fill="#0c1b2a"/><path class=w3 d="M-14 31q4-3 8 0t8 0 8 0 8 0 8 0 8 0 8 0 8 0V40H-14Z" fill="#070f18"/></g></svg>';
 const GATE='<svg class="lake gate" viewBox="0 0 40 40"><defs><radialGradient id=gtp cx="50%" cy="58%" r="60%"><stop offset="0" stop-color="#fff2f7"/><stop offset=".16" stop-color="#ff86b6"/><stop offset=".42" stop-color="#9b3cff"/><stop offset=".78" stop-color="#2b0b40"/><stop offset="1" stop-color="#0b0412"/></radialGradient><linearGradient id=gts x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a5064"/><stop offset="1" stop-color="#241f2a"/></linearGradient><clipPath id=gtc><path d="M12 37V19a8 8 0 0 1 16 0v18Z"/></clipPath></defs><ellipse class=gpl cx="20" cy="26" rx="15" ry="13" fill="#b04cff" opacity=".28"/><path d="M12 37V19a8 8 0 0 1 16 0v18Z" fill="url(#gtp)"/><g clip-path="url(#gtc)"><g class=gsw fill="none" stroke-linecap="round"><path d="M20 27c0-3 3-4 5-2s1 7-4 8-9-3-8-8 7-9 12-6" stroke="#ffd1e6" stroke-width="1" opacity=".85"/><path d="M20 27c0 3-3 4-5 2s-1-7 4-8 9 3 8 8-7 9-12 6" stroke="#c77dff" stroke-width=".8" opacity=".7"/></g><circle class=gst cx="16" cy="21" r=".5" fill="#fff"/><circle class=gst cx="24" cy="31" r=".45" fill="#fff" style="animation-delay:.8s"/><circle class=gst cx="23" cy="20" r=".35" fill="#ffd1e6" style="animation-delay:1.5s"/></g><path d="M6 38V18a14 14 0 0 1 28 0v20h-6V19a8 8 0 0 0-16 0v19Z" fill="url(#gts)" stroke="#0c0a10" stroke-width=".9"/><path d="M17.5 4.6h5l-1 4.2h-3Z" fill="#6c6076" stroke="#0c0a10" stroke-width=".6"/><g class=grn fill="#ff5a8a"><rect x="7.6" y="22" width="1.4" height="2.6" rx=".4"/><rect x="31" y="22" width="1.4" height="2.6" rx=".4"/><rect x="7.6" y="29" width="1.4" height="2.6" rx=".4"/><rect x="31" y="29" width="1.4" height="2.6" rx=".4"/><circle cx="9.8" cy="13.5" r=".9"/><circle cx="30.2" cy="13.5" r=".9"/></g><path d="M3 38.2h34" stroke="#0c0a10" stroke-width="1.6"/></svg>';
 const ICS={n:'🌑',s:GATE,m:'💎',f:'👹',j:'⛓',g:'🕳',l:'🎲',v:'🩸',z:'🩸',e:'🕯',k:SEA},LBS={n:'التعويذة',s:'البوابة',m:'الذكريات',f:'مخلوق الكابوس',j:'السلاسل',g:'السقوط في الظلام',l:'رهان الأرواح',v:'ضريبة الروح',z:'ضريبة الروح',e:'شمعة الضوء',k:'البحر المظلم'};
@@ -485,7 +626,7 @@ function setLabels(sp){Object.assign(IC,sp?ICS:IC0);Object.assign(LB,sp?LBS:LB0)
 const nameOf=t=>T[t].n||LB[T[t].k];
 
 // ================= القواعد الافتراضية =================
-const CFG0={mode:'normal',night:true,echo:true,sov:false,crf:true,ne:3,dt:15,fm:'read',cu:false,infl:false,pact:true,miss:true,boss:true,tra:false,king:false,diff:'normal',shop:true,bm:'auto',roles:true,auc:true,auc2:false,cash:6000,sal:1200,rent:1,timer:0,gmin:0,chaos:true,even:true,trade:true,loan:true,mort:true,tres:true,scard:true,deal:true,mag:true,jail:'mono',jrent:true,first:false,shuf:true,bail:500,yas:true};
+const CFG0={map:'egypt',pchat:false,mode:'normal',night:true,echo:true,sov:false,crf:true,ne:3,dt:15,fm:'read',cu:false,infl:false,pact:true,miss:true,boss:true,tra:false,king:false,diff:'normal',shop:true,bm:'auto',roles:true,auc:true,auc2:false,cash:6000,sal:1200,rent:1,timer:0,gmin:0,chaos:true,even:true,trade:true,loan:true,mort:true,tres:true,scard:true,deal:true,mag:true,jail:'mono',jrent:true,first:false,shuf:true,bail:500,yas:true};
 const cf=()=>Object.assign({},CFG0,S&&S.cfg),SAL=s=>s.cfg.sal,TRMAX=8000,LINT=.2,LRND=3;
 const DESC=()=>{const c=cf();const D0={
  s:'كل ما تعدّي البداية بتاخد '+c.sal+' 💰',
@@ -497,6 +638,7 @@ const DESC=()=>{const c=cf();const D0={
  v:'فاتورة النور: تدفع 10% من الكاش اللي معاك (300 على الأقل)',
  z:'الحاج بثيوني: ادفع 500 تمن علبة التونة',
  e:'العيدية: خد 300 من البنك 🎁',
+ x:'سوق العقارات: اختار أي أرض فاضية على اللوحة كلها واشتريها بسعرها +25%، أو سيبه وكمّل.',
  k:'واحة سيوة: كل الغرامات والضرايب بتتجمع هنا (لحد '+TRMAX+'). اللي يقف عليها ياخدها كلها',n:''};
  if(!SPM)return D0;return Object.assign({},D0,{
  n:'التعويذة: تدخل كابوسك القادم في مبارزة «قراءة الوحش»: يخفي الوحش نيته، وتظهر لك علامة قد تصدق وقد تكذب. اختر في كل جولة: أن تضرب أو تحتمي أو تهرب. كل كابوس تجتازه يرفع رتبتك: نائم ← مستيقظ (تنال جانبًا وعيبًا) ← صاعد (تستطيع بناء القلعة العظمى) ← متسامٍ.',
@@ -1076,13 +1218,35 @@ function kingShow(spec){return new Promise(res=>{const P=spec.split('|'),ty=P[0]
 const esc2=t=>String(t||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 // ---- نافذة الكلام (ثابتة ومش بتتمسح مع كل تحديث، عشان الكيبورد ما يقفلش) ----
 const kchAllowed=()=>!!(S&&S.phase==='play'&&S.cfg.mode==='spell'&&S.cfg.king&&meP()&&!meP().out&&(S.kg||(S.kgDone&&S.kgGhost)));
-function kchOpen(ev){if(ev)ev.stopPropagation();if(document.getElementById('kch')||!kchAllowed())return;const w=document.createElement('div');w.id='kch';
+function kchOpen(ev){if(ev)ev.stopPropagation();if(document.getElementById('kch')||!kchAllowed())return;if(typeof pcClose==='function'&&document.getElementById('pch'))pcClose();const w=document.createElement('div');w.id='kch';
  w.innerHTML=`<div class=kchh><b>👑 ${KGN}${S.kg?'':' · 👻 طيف'}</b><button class="b g sm" onclick="kchClose()">✕</button></div><div class=kchl id=kchl></div><div class=kchf><input id=kchi maxlength=200 placeholder="اكتب أي حاجة للملك…" autocomplete=off enterkeyhint=send><button class=b id=kchs>➤</button></div><p class=kchn>اكتب اللي انت عايزه… هيرد عليك بطريقته.</p>`;
  document.body.appendChild(w);const i=w.querySelector('#kchi');w.querySelector('#kchs').onclick=kchSend;i.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();kchSend()}});kchUpd(1);setTimeout(()=>i.focus(),60)}
 function kchClose(){const w=document.getElementById('kch');if(w)w.remove()}
 function kchSend(){const i=document.getElementById('kchi');if(!i)return;const t=i.value.trim();if(!t)return;if(Date.now()-(window._kchT||0)<3000){toast('استنى ثانية… الملك مش فاضيلك');return}window._kchT=Date.now();i.value='';act('kt',0,t)}
 function kchUpd(force){const w=document.getElementById('kch');if(!w)return;if(!kchAllowed()){kchClose();return}const L=document.getElementById('kchl'),a=(S.kchat||[]),key=a.length?a[a.length-1].id+':'+a.length:'0';if(!force&&L._k===key)return;L._k=key;
  L.innerHTML=a.map(x=>(x.m?`<div class=kme><small>${esc2(x.n)}</small>${esc2(x.m)}</div>`:'')+`<div class=kkg>👑 ${esc2(x.r)}</div>`).join('')||'<p class=mut style="text-align:center">قول حاجة… لو تجرؤ.</p>';L.scrollTop=1e9}
+// ================= 💬 شات اللاعبين (منفصل تمامًا عن كلام الملك) =================
+// حالة منفصلة (s.pc) وأكشن منفصل ('pc') وشباك منفصل (#pch). الملك مابيقراش الشات ده خالص.
+const PCQ=['😂','👏','😡','😱','🔥','👍','يلا العب','حظ سعيد','مستعجل ليه؟','هنتقم منك','ماشي 😏','GG'];
+const PCLAST={},pcCol=c=>!c||c==='#3a3a46'?'#b8c0cc':c;
+const pcOn=()=>!!(S&&S.cfg&&S.cfg.pchat&&!LOCAL&&(S.phase==='play'||S.phase==='end'));
+function pcOk(s,i,t){if(!s.cfg.pchat||!(s.phase==='play'||s.phase==='end')||typeof t!=='string')return false;t=t.replace(/\s+/g,' ').trim();if(!t||t.length>150)return false;const id=s.pl[i]&&s.pl[i].id,now=Date.now();if(PCLAST[id]&&now-PCLAST[id]<1200)return false;PCLAST[id]=now;return true}
+function pcAdd(s,i,t){t=t.replace(/\s+/g,' ').trim().slice(0,150);s.pcN=(s.pcN||0)+1;s.pc=(s.pc||[]).concat({id:s.pcN,n:s.pl[i].name,c:s.pl[i].col,o:s.pl[i].out?1:0,m:t}).slice(-30)}
+let PCSEEN=-1,PCTOAST=0;
+function pcUnread(){const a=S&&S.pc||[];if(PCSEEN<0)PCSEEN=a.length?a[a.length-1].id:0;const mn=meP()&&meP().name;return a.filter(x=>x.id>PCSEEN&&x.n!==mn).length}
+function pcOpen(ev){if(ev)ev.stopPropagation();if(!pcOn())return;if(typeof kchClose==='function')kchClose();if(document.getElementById('pch'))return;const w=document.createElement('div');w.id='pch';
+ w.innerHTML=`<div class=pchh><b>💬 شات اللاعبين</b><button class="b g sm" onclick="pcClose()">✕</button></div><div class=pchl id=pchl></div><div class=pcq>${PCQ.map((q,k)=>`<button class="b g sm" onclick="pcSendT(PCQ[${k}])">${esc2(q)}</button>`).join('')}</div><div class=kchf><input id=pchi maxlength=150 placeholder="اكتب رسالة للاعبين…" autocomplete=off enterkeyhint=send><button class=b id=pchs>➤</button></div>`;
+ document.body.appendChild(w);const i=w.querySelector('#pchi');w.querySelector('#pchs').onclick=()=>{pcSendT(i.value);i.value='';i.focus()};i.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();pcSendT(i.value);i.value=''}});pcUpd(1)}
+function pcClose(){const w=document.getElementById('pch');if(w)w.remove();pcUpd(1)}
+function pcSendT(t){t=String(t||'').trim();if(!t||!pcOn())return;if(Date.now()-(window._pcT||0)<1200){toast('استنى ثانية…');return}window._pcT=Date.now();act('pc',0,t)}
+function pcUpd(force){if(!S||!S.pl){const w=document.getElementById('pch');if(w)w.remove();return}const a=S.pc||[],w=document.getElementById('pch');if(w&&!pcOn()){w.remove()}
+ const last=a.length?a[a.length-1]:null,mn=meP()&&meP().name;
+ if(document.getElementById('pch')){if(last)PCSEEN=last.id;const L=document.getElementById('pchl'),key=last?last.id+':'+a.length:'0';if(force||L._k!==key){L._k=key;
+  L.innerHTML=a.map(x=>`<div class="${x.n===mn?'pcm':'pco'}"><small style="color:${esc2(pcCol(x.c))}">${esc2(x.n)}${x.o?' 👻':''}</small>${esc2(x.m)}</div>`).join('')||'<p class=mut style="text-align:center">لسه محدش كتب حاجة… ابدأ إنت.</p>';L.scrollTop=1e9}}
+ else if(last&&PCSEEN>=0&&last.id>PCSEEN&&last.n!==mn&&last.id!==PCTOAST&&pcOn()){PCTOAST=last.id;pcToast(last)}
+ const n=pcOn()?pcUnread():0,bn=document.getElementById('pcbn');if(bn){bn.textContent=n>9?'9+':n||'';bn.style.display=n?'':'none'}}
+function pcToast(x){let t=document.getElementById('pct');if(t)t.remove();t=document.createElement('div');t.id='pct';t.innerHTML=`<b style="color:${esc2(pcCol(x.c))}">${esc2(x.n)}:</b> ${esc2(x.m)}`;t.onclick=pcOpen;document.body.appendChild(t);setTimeout(()=>{if(t.parentNode)t.classList.add('out');setTimeout(()=>t.remove(),400)},2600)}
+
 // ---- مزامنة الذاكرة بين الأجهزة ----
 let KMSEEN='',KMSENT='';
 function kmSync(){if(!S)return;const a=S.kmE||[],k=a.length+':'+(a.length?a[a.length-1].id:'')+':'+(S.kmB?S.kmB.id:'');if(k!==KMSEEN){KMSEEN=k;kmMergeEv(a.concat(S.kmB&&S.kmB.ev||[]))}
@@ -1430,6 +1594,16 @@ function doPen(s,i,k){if(s.pl[i].ward){s.pl[i].ward=0;lg(s,'👁 لمح '+s.pl[i
  else if(k==='!salaf'){const b=o.sort((x,y)=>s.pl[x].cash-s.pl[y].cash)[0];if(b!==undefined)pay(s,i,300,b)}
  else if(k==='!jail')toJail(s,i,'اتمسك من غير رخصة');
  else if(k==='!yassin'){p.pos=FI;for(let z=0;z<2;z++){const q=rnd(PEN(s).filter(x=>x!=='!yassin'&&x!=='!jail'));lg(s,'🚗 مصيبة '+(z+1)+': '+AB[q][1]);doPen(s,i,q)}}}
+
+// ===== 🏬 سوق العقارات: تختار أي أرض فاضية من اللوحة كلها بسعرها +25% =====
+const mktList=s=>T.map((t,j)=>j).filter(j=>T[j].k==='p'&&s.own[j]===undefined&&!kgV(s,j));
+const mktPrice=(s,t,i)=>r10(T[t].p*1.25*(role(s,i)==='brk'?.9:1)*(role(s,i)==='drv'&&T[t].pj?.8:1));
+function mktBuy(s,t){const i=s.turn,p=s.pl[i],pr=mktPrice(s,t,i);p.cash-=pr;s.own[t]=i;lg(s,'🏬 '+p.name+' اشترى '+T[t].n+' من سوق العقارات بـ'+pr);chk(s,i,-1,pr);s.pend=null;endTurn(s)}
+function mktSkip(s){lg(s,'🏬 '+s.pl[s.turn].name+' اتفرّج على سوق العقارات وماشتراش');s.pend=null;endTurn(s)}
+// البوت: أرض تكمّل محافظة أو من محافظة عنده فيها، وإلا أرخص حاجة لو معاه فلوس كتير
+function mktBot(s,i){const p=s.pl[i],L=mktList(s).filter(t=>p.cash-mktPrice(s,t,i)>=600);if(!L.length)return -1;
+ const sc=t=>{const g=T[t].g,mine=T.filter((x,j)=>x.g===g&&s.own[j]===i).length,all=T.filter(x=>x.g===g).length,oth=T.some((x,j)=>x.g===g&&s.own[j]!==undefined&&s.own[j]!==i);return (mine===all-1&&!oth?100:0)+(mine>0&&!oth?40:0)+(oth?-30:0)+T[t].p/200};
+ L.sort((a,b)=>sc(b)-sc(a));return sc(L[0])>0||p.cash>6000?L[0]:-1}
 function land(s,i){if(s.kg&&kgV(s,s.pl[i].pos))s.pl[i].pos=kgNext(s,s.pl[i].pos);const p=s.pl[i],t=T[p.pos];{const tr=(s.traps||[]).find(x=>x.t===p.pos&&x.o!==i&&s.pl[x.o]&&!s.pl[x.o].out);if(tr){s.traps=s.traps.filter(x=>x!==tr);const c=Math.min(250,Math.max(0,p.cash));lg(s,'🏹 وقع '+p.name+' في فخ '+s.pl[tr.o].name+' ودفع '+c);pay(s,i,c,tr.o)}}p.mag=null;
  if(t.k!=='p'&&s.ksk){const kk=s.ksk.find(x=>x.t===p.pos&&x.by!==i&&x.until>=s.round&&!s.pl[x.by].out);if(kk){lg(s,s.cfg.mode==='spell'?'🕯 '+p.name+' قدّم 150 لمذبح '+s.pl[kk.by].name:'🏪 '+p.name+' اضطر يشتري من كشك '+s.pl[kk.by].name+' بـ150');pay(s,i,150,kk.by)}}
  if(s.cfg.mag&&t.k!=='f'&&p.role!=='cop'){const nb=[(p.pos+1)%N,(p.pos+N-1)%N].find(x=>T[x].k==='f');if(nb!==undefined)p.mag=nb}
@@ -1442,6 +1616,7 @@ function land(s,i){if(s.kg&&kgV(s,s.pl[i].pos))s.pl[i].pos=kgNext(s,s.pl[i].pos)
  else if(t.k==='n'){if(rk(p)>=3){p.cash+=500;addPts(s,p,10);lg(s,'👑 '+p.name+' متسامٍ: أكرمته التعويذة +500')}else encStart(s,i,'nm')}
  else if(t.k==='f'&&s.cfg.mode==='spell'&&s.cfg.crf){encStart(s,i,'cr')}
  else if(t.k==='f'){if(p.role==='cop')lg(s,'👮 '+p.name+' أمين شرطة: عدّى الكمين بالتحية');else{const k=rnd(PEN(s));setDrawn(s,k);doPen(s,i,k)}}
+ else if(t.k==='x'){if(mktList(s).length){s.stage='mkt';s.pend={mk:1};lg(s,'🏬 '+p.name+' دخل سوق العقارات');return}lg(s,'🏬 سوق العقارات فاضي: كل الأراضي اتباعت')}
  else if(t.k==='j'){toJail(s,i,s.cfg.mode==='spell'?'وقع في السلاسل':'وقف عند منصور')}
  else if(t.k==='g'){if(s.cfg.mode==='spell'){toJail(s,i,'سقط في الظلام');spellMsg(s,'[سقط '+p.name+' في الظلام… وأُغلقت عليه السلاسل.]')}else{p.pos=FI;p.mag=null;lg(s,'🚦 '+p.name+' اتسحب على كمين المرور!');land(s,i);return}}
  else if(t.k==='l'){if(p.role==='lucky'||Math.random()<.5){p.cash+=1200;lg(s,'🎟 '+p.name+' كسب اليانصيب +1200 🎉')}else{lg(s,'🎟 '+p.name+' ورقة اليانصيب فشلت -500');pay(s,i,500,-1)}}
@@ -1603,7 +1778,7 @@ function ok(o){const p=S.pl[S.turn];if(!o||typeof o.a!=='string'||S.trade||S.auc
  if(a==='pk')return S.stage==='pick'&&[0,1,2].includes(o.i);
  if(a==='sb')return c.shop&&S.stage==='move'&&typeof o.i==='string'&&hasSH(o.i)&&!shopWhy(S,S.turn,o.i)&&(!SH[o.i].par||shopOpts(S,S.turn,o.i).some(x=>x[0]===o.d));if(a==='e')return S.stage==='after';
  if(a==='jr')return S.stage==='jail';if(a==='jb')return S.stage==='jail'&&p.cash>=bailOf(S,S.turn);if(a==='jf')return S.stage==='jail'&&p.ab.includes('jailfree');
- if(a==='y')return S.stage==='buy'&&(p.cash>=price(S)||S.pend.m!==null);if(a==='d')return S.stage==='buy'&&c.deal&&S.pend.m===null;if(a==='k')return S.stage==='buy'&&S.pend.m===null;
+ if(a==='y')return S.stage==='buy'&&(p.cash>=price(S)||S.pend.m!==null);if(a==='d')return S.stage==='buy'&&c.deal&&S.pend.m===null;if(a==='k')return S.stage==='buy'&&S.pend.m===null;if(a==='mk')return S.stage==='mkt'&&Number.isInteger(o.i)&&mktList(S).includes(o.i)&&p.cash>=mktPrice(S,o.i,S.turn);if(a==='mkx')return S.stage==='mkt';
  if(a==='u'){if(S.stage!=='move'||!Number.isInteger(o.i)||!p.ab[o.i])return false;const k=p.ab[o.i];if(AB[k][3]==='J')return false;if(AB[k][3]==='pt'){const j=Math.floor(o.d/100),t=o.d%100;return Number.isInteger(o.d)&&j!==S.turn&&!!S.pl[j]&&!S.pl[j].out&&!S.pl[j].jail&&t>=0&&t<N}const op=opts(k,p);return !op||(op.length>0&&op.some(x=>x[0]===o.d))}
  if(a==='g'){const t=o.i;return BLD()&&Number.isInteger(t)&&T[t]&&S.own[t]===S.turn&&canBuild(S,t,S.turn)&&p.cash>=bc(S,t,S.turn)}
  if(a==='ga'){const t=o.i;return BLD()&&Number.isInteger(t)&&T[t]&&S.own[t]===S.turn&&T.some((x,j)=>x.g===T[t].g&&canBuild(S,j,S.turn)&&p.cash>=bc(S,j,S.turn))}
@@ -1619,7 +1794,7 @@ function okD(o,di){const p=S.pl[di];if(o.a==='hs')return Number.isInteger(o.i)&&
 function applyD(s,di,o){if(o.a==='hs')sellH(s,o.i,di);else if(o.a==='s')sellP(s,o.i,di);else if(o.a==='mg')mortgage(s,o.i,di);else if(o.a==='l')loan(s,o.i,di)}
 function apply(s,o){const t=o.a;
  if(t==='r')roll(s);else if(t==='pk')pickRoll(s,o.i);else if(t==='sb')shopBuy(s,o.i,o.d);else if(t==='jr')jailRoll(s);else if(t==='jb')bail(s);else if(t==='jf')jfree(s);
- else if(t==='y')buy(s);else if(t==='d')dealDraw(s);else if(t==='k'){const t0=s.pend.t;lg(s,'🚶 '+s.pl[s.turn].name+' ساب '+T[t0].n);if(s.cfg.auc2&&s.pl.filter(x=>!x.out).length>1){s.pend=null;startAuc(s,[t0],1)}else endTurn(s)}else if(t==='e')nextTurn(s);
+ else if(t==='y')buy(s);else if(t==='mk')mktBuy(s,o.i);else if(t==='mkx')mktSkip(s);else if(t==='d')dealDraw(s);else if(t==='k'){const t0=s.pend.t;lg(s,'🚶 '+s.pl[s.turn].name+' ساب '+T[t0].n);if(s.cfg.auc2&&s.pl.filter(x=>!x.out).length>1){s.pend=null;startAuc(s,[t0],1)}else endTurn(s)}else if(t==='e')nextTurn(s);
  else if(t==='u')useAb(s,o.i,o.d);else if(t==='g')build(s,o.i);else if(t==='ga')buildAll(s,o.i);else if(t==='s')sellP(s,o.i);else if(t==='hs')sellH(s,o.i);
  else if(t==='mg')mortgage(s,o.i);else if(t==='rd')redeem(s,o.i);else if(t==='l')loan(s,o.i);else if(t==='lr')repay(s);
  else if(t==='vc'){const p=s.pl[s.turn],q=s.pl[o.i],n=[2,2,3][AL(p)-1];p.vcr=s.round;if((q.anch||0)>=s.round)lg(s,'🪨 '+q.name+' ثابت كالحجر، ما اتحركش');else if(attackOk(s,o.i)){q.pos=(q.pos+N-n)%N;lg(s,'🗣 أمر صوتُ '+p.name+' '+q.name+' بالتراجع '+n+' خطوات');spellMsg(s,'[تراجع '+q.name+'… لقد أطاع الصوت.]')}else lg(s,'🗣 حاول '+p.name+' أن يأمر '+q.name+' لكنه لم يُطِع 🛡')}
@@ -1633,6 +1808,7 @@ function hostApply(id,o){if(!S||S.phase!=='play'||!o)return;const T0=S.trade,go=
  const di=S.pl.findIndex(x=>x.id===id);if(di<0)return;
  if(o.a==='x'){if(!S.pl[di].out)go(s=>surrender(s,di));return}
  if(o.a==='kick'){if(S.host===id&&Number.isInteger(o.i)&&S.pl[o.i]&&S.pl[o.i].id!==id&&!S.pl[o.i].out)go(s=>{s.ban=s.ban||[];s.ban.push(s.pl[o.i].id);surrender(s,o.i,1)});return}
+ if(o.a==='pc'){if(pcOk(S,di,o.d))go(s=>pcAdd(s,di,o.d));return}
  if(S.pl[di].out)return;
  if(o.a==='kt'){if(typeof o.d==='string'&&kgChatOk(S,di))go(s=>kgChat(s,di,o.d));return}
  if(o.a==='km'){if(Array.isArray(o.d)&&o.d.length<=300&&kmMergeEv(o.d))go(s=>{s.kmB={id:Date.now()%1e9,ev:KM.ev.slice(-150)}});return}
@@ -1682,7 +1858,7 @@ function setLook(i,ic,col){if(!S||S.phase!=='lobby'||!S.pl[i])return;const p=S.p
  if(LOCAL||HOST){if(!LOCAL&&p.id!==me)return;const s=clone(S);s.pl[i].ic=ic;s.pl[i].col=col;commit(s)}else if(conn&&conn.open&&p.id===me)conn.send({t:'look',id:me,ic,col})}
 
 // ================= بدء اللعبة =================
-function start(){const s=clone(S);s.cfg=Object.assign({},CFG0,s.cfg);fixLook(s);s.bm=s.cfg.bm==='auto'?(s.pl.length>=6?'big':'small'):s.cfg.bm;if(s.cfg.mode==='spell'){s.cfg.roles=false;s.cfg.chaos=false}buildBoard(s.bm,s.cfg.mode);if(s.cfg.shuf)shuf(s.pl);
+function start(){const s=clone(S);s.cfg=Object.assign({},CFG0,s.cfg);fixLook(s);s.bm=s.cfg.bm==='auto'?(s.pl.length>=6?'big':'small'):s.cfg.bm;if(s.cfg.mode==='spell'){s.cfg.roles=false;s.cfg.chaos=false}buildBoard(s.bm,s.cfg.mode,mapOf(s));if(s.cfg.shuf)shuf(s.pl);
  Object.assign(s,{phase:'play',tr:0,trade:null,lv:{},en:1,evs:[],ab:[],dl:[],own:{},off:{},mg:{},dbt:[],round:1,turn:0,stage:'move',log:['اللعبة بدأت! 🎲'],chaos:null,gt:Date.now(),tn:0});
  s.pl.forEach(p=>{Object.assign(p,{cash:s.cfg.cash,pos:0,ab:[],debts:[],out:0,jail:0,skip:0,pts:s.cfg.shop?20:0,lc:0,lcd:0,su:{},nm:0,asp:null,tc:0,bld:0,swd:0,lant:0});if(!s.cfg.scard)return;let k;do k=dAb(s);while(k[0]==='!'||k==='jailfree');p.ab.push(k);lg(s,'🎁 '+p.name+' بدأ بكارت «'+AB[k][1]+'»')});
  if(s.cfg.roles){const ks=shuf(Object.keys(ROLES));s.pl.forEach((p,i)=>{p.role=ks[i%ks.length];lg(s,ROLES[p.role][0]+' '+p.name+' طلع «'+ROLES[p.role][1]+'»')})}else s.pl.forEach(p=>p.role=null);
@@ -1704,10 +1880,19 @@ const nf=n=>{const L=Math.max(...n.split(' ').map(x=>x.length)),T=n.length,k=Mat
 const HOUSE=`<svg viewBox="0 0 12 12"><path d="M.8 6.3 6 1.4l5.2 4.9Z" fill="#c94141"/><rect x="2.2" y="6.2" width="7.6" height="5" fill="#2f9e58"/></svg>`,HOTEL=`<svg viewBox="0 0 16 12"><rect x="1" y="3" width="14" height="8.6" rx=".8" fill="#c94141"/><path d="M.4 3.6 8 .4l7.6 3.2Z" fill="#7a1414"/><g fill="#ffe9a8"><rect x="3" y="5" width="2" height="2"/><rect x="7" y="5" width="2" height="2"/><rect x="11" y="5" width="2" height="2"/></g></svg>`;
 const SLV=['','⛺','🗼','🏯','🏰','🏛'],SLN=['','معسكر','برج','حصن','قلعة','قلعة عظمى'];
 const HS=lv=>SPM?`<span class=slv>${SLV[lv]}</span>`:lv>=5?HOTEL:HOUSE.repeat(lv);
-const lvName=l=>SPM?SLV[l]+' '+SLN[l]:(l<5?l+' بيت '+'🏠'.repeat(l):'فندق 🏨'),lvIcon=l=>SPM?SLV[l]:(l>=5?'🏨':'🏠'.repeat(l));
+const lvName=l=>SPM?SLV[l]+' '+SLN[l]:PF.skin==='v3'?(l<5?['','بيت','بيت دورين','عمارة','برج'][l]+' ('+l+')':'ناطحة سحاب (فندق)')+' <span class=lvi>'+BLDG[l]+'</span>':(l<5?l+' بيت '+'🏠'.repeat(l):'فندق 🏨'),lvIcon=l=>SPM?SLV[l]:PF.skin==='v3'?`<span class=lvi>${BLDG[Math.min(5,l)]}</span>`:(l>=5?'🏨':'🏠'.repeat(l));
+
+// ===== 🏗 المباني على اللوحة: بيت ← بيت دورين ← عمارة ← برج ← ناطحة (الفندق)، بلون صاحبها =====
+const BW=(x,y,c,r,w,h,gx,gy)=>{let o='';for(let j=0;j<r;j++)for(let i=0;i<c;i++)o+=`<rect x="${x+i*gx}" y="${y+j*gy}" width="${w}" height="${h}" rx=".3" fill="#ffe7a3" opacity="${(i*7+j*3)%5?'.95':'.35'}"/>`;return o};
+const BLDG=[0,
+ `<svg class="bg1" viewBox="0 0 24 24"><path d="M3 13 12 5l9 8z" fill="#2a1f1a"/><rect x="5" y="12.5" width="14" height="9.5" rx="1" style="fill:var(--oc)"/><rect x="10.3" y="16" width="3.4" height="6" fill="#2a1f1a" opacity=".55"/><rect x="6.6" y="14.5" width="2.6" height="2.6" fill="#ffe7a3"/><rect x="14.8" y="14.5" width="2.6" height="2.6" fill="#ffe7a3"/></svg>`,
+ `<svg class="bg2" viewBox="0 0 24 24"><path d="M4 9 12 3l8 6z" fill="#2a1f1a"/><rect x="5" y="8.5" width="14" height="13.5" rx="1" style="fill:var(--oc)"/><rect x="5" y="14.6" width="14" height=".8" fill="#000" opacity=".25"/>${BW(6.6,10.3,3,2,2.6,2.6,4.1,6.2)}<rect x="10.3" y="17.8" width="3.4" height="4.2" fill="#2a1f1a" opacity=".55"/></svg>`,
+ `<svg class="bg3" viewBox="0 0 24 24"><rect x="4.5" y="4" width="15" height="18" rx="1" style="fill:var(--oc)"/><rect x="4" y="3.2" width="16" height="1.6" rx=".6" fill="#2a1f1a"/>${BW(6,6,4,4,2.1,2.1,3.2,3.6)}<rect x="10.4" y="19.4" width="3.2" height="2.6" fill="#2a1f1a" opacity=".6"/></svg>`,
+ `<svg class="bg4" viewBox="0 0 24 24"><rect x="2.5" y="10" width="7" height="12" rx=".8" style="fill:var(--oc)" opacity=".7"/><rect x="8" y="1.8" width="10" height="20.2" rx="1" style="fill:var(--oc)"/><rect x="7.6" y="1.2" width="10.8" height="1.4" rx=".5" fill="#2a1f1a"/>${BW(9.3,3.6,3,6,1.9,1.9,2.8,2.9)}${BW(3.6,12,2,3,1.6,1.6,2.6,3)}<rect x="18" y="13" width="3.5" height="9" rx=".6" style="fill:var(--oc)" opacity=".55"/></svg>`,
+ `<svg class="bg5" viewBox="0 0 24 30"><path d="M12 0v4" stroke="#ffd27a" stroke-width=".9"/><circle cx="12" cy=".9" r=".9" fill="#ff5a5a" class="blk"/><path d="M8 7 12 3.5 16 7z" fill="#ffd27a"/><rect x="7.5" y="6.8" width="9" height="23.2" rx="1" style="fill:var(--oc)"/><rect x="2" y="16" width="5.5" height="14" rx=".8" style="fill:var(--oc)" opacity=".65"/><rect x="16.5" y="13" width="5.5" height="17" rx=".8" style="fill:var(--oc)" opacity=".75"/>${BW(8.7,8.6,3,8,1.8,1.6,2.55,2.55)}<rect x="7.5" y="10" width="9" height=".7" fill="#ffd27a" opacity=".8"/></svg>`];
 function cell(i){const bk=(S.blks||[]).find(b=>b.t===i),ks=(S.ksk||[]).find(x=>x.t===i&&x.until>=S.round),t=T[i],[r,c]=POS[i],o=S.own[i],cr=i%SIDE===0,mg=S.cfg.mag&&t.k!=='f'&&[(i+1)%N,(i+N-1)%N].some(x=>T[x].k==='f'),lv=S.lv[i]||0;
- let cls='c'+(t.k!=='p'?' sp':'')+(cr?' cr':'')+(!cr&&(c===0||c===SIDE)?' sdc':'')+(mg?' mag':'')+(t.k==='f'?' f1':'')+(t.k==='k'?' k1':'')+(o!==undefined?' ow':'')+(i===FLASH?' fl':'')+(S.mg[i]?' mgd':'')+(SPM&&S.fl&&t.k==='p'&&S.fl.includes(t.g)?' fld':'')+(S.boss&&S.boss.pos===i?' bst':'')+(SPM&&o!==undefined&&!t.sc&&echoG(S,o)===t.g?' ech':'')+(kgV(S,i)?' kgv':'')+((S.traps||[]).some(x=>x.t===i&&S.pl[x.o]&&S.pl[x.o].id===me)?' trp':'');
- let h;if(kgV(S,i)){const L=S.kg.lands.find(x=>x.t===i);h=`<span class=kgc style="animation-delay:-${Math.max(0,Date.now()-(L.at||0))}ms"></span><span class=n style="opacity:.55">${cellN(t)}</span>`}else if(t.k==='p'){const nm=cellN(t);h=`<i class=bar style="background:${GC[t.g]}"></i>${t.sc?`<span class=sic>${t.ic}</span>`:''}<span class=n style="${nf(nm)}">${nm}</span><span class="pr${o!==undefined?' rn':''}">${o!==undefined&&!S.mg[i]?(t.ut?'🎲×'+r10(UTM[Math.min(3,T.filter((y,j)=>y.ut&&S.own[j]===o).length)]*S.cfg.rent):rentOf(S,i)):t.p}</span>${lv?`<b class=lv>${HS(lv)}</b>`:''}`}
+ let cls='c'+(t.k!=='p'?' sp':'')+(cr?' cr':'')+(!cr&&(c===0||c===SIDE)?' sdc':'')+(mg?' mag':'')+(t.k==='f'?' f1':'')+(t.k==='k'?' k1':'')+(t.k==='x'?' mk1':'')+(!SPM&&lv&&t.k==='p'?' hb':'')+(o!==undefined?' ow':'')+(i===FLASH?' fl':'')+(S.mg[i]?' mgd':'')+(SPM&&S.fl&&t.k==='p'&&S.fl.includes(t.g)?' fld':'')+(S.boss&&S.boss.pos===i?' bst':'')+(SPM&&o!==undefined&&!t.sc&&echoG(S,o)===t.g?' ech':'')+(kgV(S,i)?' kgv':'')+((S.traps||[]).some(x=>x.t===i&&S.pl[x.o]&&S.pl[x.o].id===me)?' trp':'');
+ let h;if(kgV(S,i)){const L=S.kg.lands.find(x=>x.t===i);h=`<span class=kgc style="animation-delay:-${Math.max(0,Date.now()-(L.at||0))}ms"></span><span class=n style="opacity:.55">${cellN(t)}</span>`}else if(t.k==='p'){const nm=cellN(t);h=`<i class=bar style="background:${GC[t.g]}"></i>${t.sc?`<span class=sic>${t.ic}</span>`:''}<span class=n style="${nf(nm)}">${nm}</span><span class="pr${o!==undefined?' rn':''}">${o!==undefined&&!S.mg[i]?(t.ut?'🎲×'+r10(UTM[Math.min(3,T.filter((y,j)=>y.ut&&S.own[j]===o).length)]*S.cfg.rent):rentOf(S,i)):t.p}</span>${lv?(SPM?`<b class=lv>${HS(lv)}</b>`:`<b class="bld l${lv}">${BLDG[Math.min(5,lv)]}</b>`):''}`}
  else h=`<span class=ic>${IC[t.k]}</span><span class=n style="${nf(cellL(t.k))}">${cellL(t.k)}</span>${t.k==='k'&&S.tr?`<span class=pr>${fmt(S.tr)}</span>`:''}`;
  return `<div data-t="${i}" onclick="tip(${i})" class="${cls}" style="grid-row:${r+1};grid-column:${c+1}${o!==undefined?';--oc:'+ocol(o):''}">${h}${o!==undefined?`<b class=own>${SHP(S.pl[o].ic,'#fff')}</b>`:''}${bk?`<b class=bk>${SPM?'🕸':'🚧'}</b>`:''}${ks?`<b class=ks style="--kc:${ocol(ks.by)}">${SPM?'🕯':'🏪'}</b>`:''}</div>`}
 const PIPS=[0,[[2,2]],[[1,1],[3,3]],[[1,1],[2,2],[3,3]],[[1,1],[3,1],[1,3],[3,3]],[[1,1],[3,1],[2,2],[1,3],[3,3]],[[1,1],[3,1],[1,2],[3,2],[1,3],[3,3]]];
@@ -1725,9 +1910,11 @@ function dockMain(){const p=S.pl[S.turn],m=meP(),mine=p.id===me;
  if(S.auc)return `<p class=tn>🔨 مزاد على ${T[S.auc.q[0]].n} — أعلى سعر ${S.auc.by>=0?S.auc.bid+' ('+S.pl[S.auc.by].name+')':'لسه'}</p><button class=b onclick="PEEK=0;render()">افتح المزاد</button>`;
  if(S.trade&&mine)return `<p class=tn>مستني رد ${S.pl[S.trade.to].name} على عرضك ⏳</p><button class="b g" onclick="act('tc')">إلغاء العرض</button>`;
  if(S.trade)return `<p class=tn>${S.pl[S.trade.from].name} عارض صفقة على ${S.pl[S.trade.to].name}…</p>`;
- if(!mine)return `<p class=tn>الدور على ${p.name} ⏳</p>${isOff(p.id)?'<p class=mut>📴 '+p.name+' مش متصل — لو مارجعش الموبايل هيلعب بداله بعد ثواني</p>':''}<p class=mut>${p.jail?IC.j+' '+(SPM?'متقيّد في السلاسل':'محبوس عند منصور'):'تقدر تتفرج على الخانات بالضغط عليها'}</p>`;
+ if(!mine)return `<p class=tn>${S.stage==='mkt'?'🏬 '+p.name+' في سوق العقارات بيختار…':'الدور على '+p.name+' ⏳'}</p>${isOff(p.id)?'<p class=mut>📴 '+p.name+' مش متصل — لو مارجعش الموبايل هيلعب بداله بعد ثواني</p>':''}<p class=mut>${p.jail?IC.j+' '+(SPM?'متقيّد في السلاسل':'محبوس عند منصور'):'تقدر تتفرج على الخانات بالضغط عليها'}</p>`;
  const who=LOCAL?`<p class=mut style="margin:0">الدور على <b style="color:${colOf(S.turn)}">${p.name}</b></p>`:'';
  if(S.stage==='jail'){const bl=S.cfg.bail;return who+`<p class=tn>${IC.j} إنت في ${LB.j} — محاولة ${p.jail} من 3</p><p class=mut>ارمي دوبل تخرج ببلاش، أو ادفع كفالة ${bl} وارمي عادي.${S.cfg.jrent?' وإنت جوه محدش بيدفعلك إيجار.':''}</p><div class=btns><button class="b" onclick="act('jr')">🎲 جرّب دوبل</button><button class="b g" ${p.cash<bl?'disabled':''} onclick="act('jb')">💵 ادفع ${bl}</button>${p.ab.includes('jailfree')?`<button class="b g" onclick="act('jf')">🗝 معرفة في القسم</button>`:''}</div>`}
+if(S.stage==='mkt'){const L=mktList(S),gs=[...new Set(L.map(t=>T[t].g))];
+  return who+`<p class=tn>🏬 سوق العقارات: اختار أي أرض فاضية <span class=mut>(السعر +25%)</span></p><div class=mkl>${gs.map(g=>`<div class=mkg><b style="--gc:${GC[g]}">${T.find(x=>x.g===g).sc?(T.find(x=>x.g===g).pj?'🚐 المشاريع':'⚡ الشركات'):GV[g][0]}</b><div class=mkr>${L.filter(t=>T[t].g===g).map(t=>{const pr=mktPrice(S,t,S.turn),mine=T.filter((x,j)=>x.g===g&&S.own[j]===S.turn).length;return `<button class="mkb" ${m.cash<pr?'disabled':''} onclick="cfm('تشتري ${T[t].n} بـ${pr}؟',()=>act('mk',${t}))" style="--gc:${GC[g]}"><span>${T[t].n}</span><small>${pr}${mine?' · معاك '+mine:''}</small></button>`}).join('')}</div></div>`).join('')}</div><button class="b g" onclick="act('mkx')">مش عايز حاجة ← كمّل</button>`}
  if(S.stage==='buy'&&S.pend.m!==null){const pe=S.pend,t=T[pe.t],pr=price(S),x=pe.m,short=m.cash<pr;
   return who+`<p class=tn>🃏 ورقة الصفقة طلعت: ${x<1?'خصم ×'+x+' 🎉':x>1?'غلاء ×'+x+' 😬':'سعر عادي ×1'}</p><div class=bgd style="font-size:15px"><div class=bt><span>${t.n}</span><span>السعر الأصلي ${t.p}</span></div><div class=bt><b>هتدفع</b><b style="font-size:22px;color:var(--ac)">${pr}</b></div><div class=bt><span class=mut>معاك</span><span>${fmt(m.cash)} ← هيفضل ${fmt(m.cash-pr)}</span></div></div>${short?'<p class=bad style="font-size:13px">⚠️ فلوسك مش مكفية: هتبقى بالسالب ولازم تستلف أو تبيع أو ترهن بعدها</p>':''}<button class="b roll" onclick="act('y')">💵 ادفع ${pr}</button>`}
  if(S.stage==='buy'){const pe=S.pend,t=T[pe.t],pr=price(S),c={l:0,n:0,h:0};(S.dl||[]).forEach(x=>c[x<1?'l':x>1?'h':'n']++);
@@ -1740,8 +1927,8 @@ function cardsHTML(m){const mine=S.pl[S.turn]===m;
   return `<div class=pc ${dis?'disabled':''} onclick="${o?`TRAY=0;ask={i:${i},k:'${k}'};render()`:`TRAY=0;act('u',${i})`}"><span class=ic>${AB[k][0]}</span><b>${AB[k][1]}</b><small>${AB[k][2]}</small></div>`}).join('')+'</div><p class=mut>الكروت بتتلعب في دورك قبل ما ترمي النرد</p>':'<p class=mut>مفيش كروت. اوقف على السوق 🛍</p>'}
 function PLAY(){const m=meP(),cur=S.pl[S.turn],myt=cur.id===me&&!S.trade,n=S.pl.length,nw=innerWidth<400,cols=n<=3?n:nw?(n<=4?2:n<=6?3:4):(n<=4?n:n<=6?3:n<=8?4:5);
  const VT=S.pl.reduce((a,p,i)=>a+(p.out?0:Math.max(0,val(S,i))),0)||1;const chips=S.pl.map((p,i)=>`<div id="pp${i}" class="pp${i===S.turn?' on':''}${p.id===me&&!LOCAL?' me':''}${p.out?' out':''}" onclick="PI=${i};render()"><i class=wpb style="width:${p.out?0:Math.round(100*Math.max(0,val(S,i))/VT)}%"></i><span class=av>${pieceOf(i)}</span><b class=nm>${S.cfg.mode==='spell'?'<span class=rkc'+TP(RANK[rk(p)][0]+' '+p.name+' '+RANK[rk(p)][1]+(p.asp&&rk(p)?' · '+ASP[p.asp].ic+' جانب '+ASP[p.asp].n+': '+ASP[p.asp].pw(AL(p))+(ASA[p.asp]?' · ⚡ «'+ASA[p.asp][1]+'»: '+ASA[p.asp][2]+((p.aar||0)>S.round?' (ترجع جولة '+p.aar+')':''):'')+' · ⚠️ '+ASP[p.asp].fl+(txHas(S,p)?' · ✨ قدرة المتسامي '+TRA[p.asp][0]+' «'+TRA[p.asp][1]+'»: '+TRA[p.asp][2]+((p.txr||0)>S.round?' (ترجع جولة '+p.txr+')':' (جاهزة)'):''):' (لم يستيقظ بعد، فلا جانب له)'),p.asp&&rk(p)?'الجوانب':'الكوابيس')+'>'+RANK[rk(p)][0]+(p.asp&&rk(p)?ASP[p.asp].ic:'')+'</span>'+(p.scar?'<span'+TP(SCARS[p.scar][1]+' ندبة «'+SCARS[p.scar][2]+'»: '+SCARS[p.scar][3]+'. تُشفى بأي انتصار في مبارزة أو بماء النسيان.','الكوابيس')+'>'+SCARS[p.scar][1]+'</span>':''):''}${p.role?ROLES[p.role][0]:''}${p.name}${p.jail?' 🔒':''}${isOff(p.id)&&!p.out?' 📴':''}</b><span class=cs>${W('cur')} ${fmt(p.cash)}${S.cfg.shop?` <span style="color:var(--mut);font-weight:700">⭐${p.pts||0}</span>`:''}</span></div>`).join('');
- const fog=SPM&&S.night?'<div class=fog><i></i><i></i><i></i></div>':'';const mid=`<div class=mid style="grid-area:2/2/${SIDE+1}/${SIDE+1}"><div class=lg1>${SPM?'عالم الأحلام':'بنك الخربطة'}</div>${DICE()}<div class=tr>${SPM?'🌊 البحر المظلم':LAKE+' الكنز'} ${fmt(S.tr||0)}</div>${SPM&&S.cfg.night?`<div class=cz${TP(S.night?'🌙 الليل: البحر أغرق منطقتين (لا جزية فيهما)، ومن يقف فيهما يخسر 10%. وكل ليلة لعنة مختلفة'+(S.sea?': '+S.sea.n+' — '+S.sea.d:'')+'.':'☀️ النهار: البحر المظلم هادئ. حين يحلّ الليل يُغرق منطقتين عشوائيتين ويأتي بلعنة.','الليل')}>${S.night?'🌙 ليل'+(S.sea?' — '+S.sea.ic+' '+S.sea.n+'<br><small>'+S.sea.d+'</small>':' — البحر عالي'):'☀️ نهار — الليل بعد '+((S.cfg.ne||3)-S.round%(S.cfg.ne||3))+' جولة'}</div>`:''}${S.chaos?`<div class=cz>🌪 ${S.chaos.name}</div>`:''}${S.boss?`<div class=cz${TP('🐉 الوحش الأخير: من يقف على خانته يبارزه، وكل جرح يبقى. ومن يُسقطه ينال 6000. يتنقل كل ليلة.','الوحش الأخير')}>🐉 التنين آكل النجوم عند ${T[S.boss.pos].n} · ❤️ ${S.boss.hp}/${S.boss.max}</div>`:''}${!S.kg&&S.kgGhost&&S.cfg.king&&S.cfg.mode==='spell'&&meP()&&!meP().out?`<div class="cz kgz">👻 طيف ${KGN} يحوم فوق اللوحة… <button class="b sm kgtb" onclick="kchOpen(event)">💬 كلّم الطيف</button></div>`:''}${S.kg?`<div class="cz kgz"${TP('👑 '+KGN+': حياته مشتركة بينكم. كل لاعب يقدر يتحدّاه في دوره قبل الرمي، ولو خسرت بتدفع دَين. وكل جولة بيبتلع أرض أو اتنين. ولو فضل عايش لحد الحساب الأخير، كلكم تقاتلوه بالدور، ولو سقطتم كلكم يكسب هو.',KGN)}>👑 ${KGN} · ❤️ ${S.kg.hp}/${S.kg.max}<br><small>${S.kg.phase==='relay'?'⚖️ الحساب الأخير':'الحساب الأخير بعد '+Math.max(0,S.kg.end-S.round)+' جولة'}${Object.keys(S.kg.dmg).length?' · '+Object.keys(S.kg.dmg).sort((a,b)=>S.kg.dmg[b]-S.kg.dmg[a]).slice(0,3).map(k=>S.pl[k].name+' '+S.kg.dmg[k]).join(' · '):''}</small><br><button class="b sm kgtb" onclick="kchOpen(event)">💬 كلّمه</button></div>`:''}${(S.pacts||[]).filter(x=>x.until>=S.round).map(x=>`<div class=cz>🕊 ${S.pl[x.a].name} ↔ ${S.pl[x.b].name} (لحد جولة ${x.until})</div>`).join('')}${inflK(S)?`<div class=cz>${SPM?'📈 اشتداد التعويذة':'📈 الغلا'}: ${SPM?'الجزية':'الإيجار'} ×${inflR(S).toFixed(1)} · ${SPM?'المكافأة':'المرتب'} ×${inflS(S).toFixed(1)}</div>`:''}<div class=lgs>${S.log.slice(0,3).join('<br>')}</div></div>`;
- const hd=`<div class=hd><div class=chs><span class=ch>🎲 جولة ${S.round}</span>${HOSTOFF?'<span class="ch tmr">📡 المضيف مش متصل…</span>':''}<span class="ch gt" id=clk>${clockTxt()}</span>${S.cfg.timer?'<span class="ch tmr" id=tmr>⏱</span>':''}</div><div class=ib><button onclick="LOGO=1;render()" aria-label="السجل">📜</button><button onclick="MN='guide';GP=-1;render()" aria-label="الدليل">📕</button><button onclick="MN='rules';render()" aria-label="القواعد">📖</button><button onclick="MN='prefs';render()" aria-label="الإعدادات">⚙️</button></div></div>`;
+ const fog=SPM&&S.night?'<div class=fog><i></i><i></i><i></i></div>':'';const mid=`<div class=mid style="grid-area:2/2/${SIDE+1}/${SIDE+1}"><div class=lg1>${SPM?'عالم الأحلام':'بنك الخربطة'}</div>${!SPM&&BMP!=='egypt'?`<div class=mapn>${MAPS[BMP].n}</div>`:''}${DICE()}<div class=tr>${SPM?'🌊 البحر المظلم':LAKE+' الكنز'} ${fmt(S.tr||0)}</div>${SPM&&S.cfg.night?`<div class=cz${TP(S.night?'🌙 الليل: البحر أغرق منطقتين (لا جزية فيهما)، ومن يقف فيهما يخسر 10%. وكل ليلة لعنة مختلفة'+(S.sea?': '+S.sea.n+' — '+S.sea.d:'')+'.':'☀️ النهار: البحر المظلم هادئ. حين يحلّ الليل يُغرق منطقتين عشوائيتين ويأتي بلعنة.','الليل')}>${S.night?'🌙 ليل'+(S.sea?' — '+S.sea.ic+' '+S.sea.n+'<br><small>'+S.sea.d+'</small>':' — البحر عالي'):'☀️ نهار — الليل بعد '+((S.cfg.ne||3)-S.round%(S.cfg.ne||3))+' جولة'}</div>`:''}${S.chaos?`<div class=cz>🌪 ${S.chaos.name}</div>`:''}${S.boss?`<div class=cz${TP('🐉 الوحش الأخير: من يقف على خانته يبارزه، وكل جرح يبقى. ومن يُسقطه ينال 6000. يتنقل كل ليلة.','الوحش الأخير')}>🐉 التنين آكل النجوم عند ${T[S.boss.pos].n} · ❤️ ${S.boss.hp}/${S.boss.max}</div>`:''}${!S.kg&&S.kgGhost&&S.cfg.king&&S.cfg.mode==='spell'&&meP()&&!meP().out?`<div class="cz kgz">👻 طيف ${KGN} يحوم فوق اللوحة… <button class="b sm kgtb" onclick="kchOpen(event)">💬 كلّم الطيف</button></div>`:''}${S.kg?`<div class="cz kgz"${TP('👑 '+KGN+': حياته مشتركة بينكم. كل لاعب يقدر يتحدّاه في دوره قبل الرمي، ولو خسرت بتدفع دَين. وكل جولة بيبتلع أرض أو اتنين. ولو فضل عايش لحد الحساب الأخير، كلكم تقاتلوه بالدور، ولو سقطتم كلكم يكسب هو.',KGN)}>👑 ${KGN} · ❤️ ${S.kg.hp}/${S.kg.max}<br><small>${S.kg.phase==='relay'?'⚖️ الحساب الأخير':'الحساب الأخير بعد '+Math.max(0,S.kg.end-S.round)+' جولة'}${Object.keys(S.kg.dmg).length?' · '+Object.keys(S.kg.dmg).sort((a,b)=>S.kg.dmg[b]-S.kg.dmg[a]).slice(0,3).map(k=>S.pl[k].name+' '+S.kg.dmg[k]).join(' · '):''}</small><br><button class="b sm kgtb" onclick="kchOpen(event)">💬 كلّمه</button></div>`:''}${(S.pacts||[]).filter(x=>x.until>=S.round).map(x=>`<div class=cz>🕊 ${S.pl[x.a].name} ↔ ${S.pl[x.b].name} (لحد جولة ${x.until})</div>`).join('')}${inflK(S)?`<div class=cz>${SPM?'📈 اشتداد التعويذة':'📈 الغلا'}: ${SPM?'الجزية':'الإيجار'} ×${inflR(S).toFixed(1)} · ${SPM?'المكافأة':'المرتب'} ×${inflS(S).toFixed(1)}</div>`:''}<div class=lgs>${S.log.slice(0,3).join('<br>')}</div></div>`;
+ const hd=`<div class=hd><div class=chs><span class=ch>🎲 جولة ${S.round}</span>${HOSTOFF?'<span class="ch tmr">📡 المضيف مش متصل…</span>':''}<span class="ch gt" id=clk>${clockTxt()}</span>${S.cfg.timer?'<span class="ch tmr" id=tmr>⏱</span>':''}</div><div class=ib>${pcOn()?'<button id=pcb onclick="pcOpen(event)" aria-label="الشات">💬<i id=pcbn style="display:none"></i></button>':''}<button onclick="LOGO=1;render()" aria-label="السجل">📜</button><button onclick="MN='guide';GP=-1;render()" aria-label="الدليل">📕</button><button onclick="MN='rules';render()" aria-label="القواعد">📖</button><button onclick="MN='prefs';render()" aria-label="الإعدادات">⚙️</button></div></div>`;
  const quick='<div class=qr style="grid-template-columns:repeat('+(S.cfg.shop?5:4)+',1fr)">'+(S.cfg.shop?FAB((SPM?'الأرواح 🔮':'المتجر ⭐')+(m?m.pts||0:0),SPM?'🔮':'🏪',"MN='shop';render()",!m||m.out):'')+FAB('بناء','🏗',"MN='build';render()",!m||m.out)+FAB(TRD?'كمّل الصفقة':'تبادل','🤝','openTrade()',!myt||!AFT()||!S.cfg.trade)+FAB('كروتي ('+(m?m.ab.length:0)+')','🎴','TRAY=1;render()',!m)+FAB('القايمة','💼',"MN='menu';render()",!m)+'</div>';
  return `<div id=v2 class="${PF.t3?'t3':''}">${hd}<div class=strip style="--n:${cols}">${chips}</div><div class=stage id=stage>${PF.zb?`<div class=zb><button onclick="zoomBy(1.4)" aria-label="تكبير">＋</button><button onclick="zoomBy(1/1.4)" aria-label="تصغير">－</button><button onclick="UZ=null;camApply()" aria-label="اللوحة كلها">⤢</button></div>`:''}<div class=tilt><div class=bd id=bd style="grid-template-columns:1.5fr repeat(${SIDE-1},minmax(0,1fr)) 1.5fr;grid-template-rows:1.5fr repeat(${SIDE-1},minmax(0,1fr)) 1.5fr;height:calc(var(--bs)*${BM==='big'?1.22:1.16});--cf:${BM==='big'?.0176:.0205}">${T.map((_,i)=>cell(i)).join('')}${mid}${fog}<div id=pwl></div></div></div></div><div class=dock id=dock><div class=main>${dockMain()}</div>${quick}</div>${TRAY&&m?`<div class=tray onclick="if(event.target===this){TRAY=0;render()}"><div class=trayin><h3>🎴 كروتي</h3>${cardsHTML(m)}<button class="b g w" onclick="TRAY=0;render()">قفل</button></div></div>`:''}</div>`}
 function clockTxt(){if(!S||!S.gt)return '⏱ 0:00';const now=Date.now()-OFF,el=Math.floor((now-S.gt)/1000);if(S.cfg.gmin){const l=Math.max(0,S.cfg.gmin*60-el);return '⏳ '+Math.floor(l/60)+':'+String(l%60).padStart(2,'0')}const h=Math.floor(el/3600),mm=Math.floor(el%3600/60),ss=el%60;return '⏱ '+(h?h+':'+String(mm).padStart(2,'0'):mm)+':'+String(ss).padStart(2,'0')}
@@ -2464,7 +2651,7 @@ function MODAL0(){if(!S||S.phase!=='play')return '';if(CF)return mdl(`<h3>⚠️
 let GP=-1,GUIDEL=[];const guideAt=kw=>{MN='guide';GP=-1;render();const i=GUIDEL.findIndex(x=>x[0].includes(kw));GP=i;render()};
 function GUIDE(){const c=cf(),sp=S?S.cfg.mode==='spell':PF.gm==='spell',P=a=>a.map(x=>'<p>'+x+'</p>').join(''),SK=Object.keys(SH).filter(k=>!!SH[k].sp===sp);
  const N=[
- ['👋 أهلاً بيك','ده دليل بيشرح «بنك الخربطة» من الأول للآخر. اقلب الصفحات بالأسهم تحت.',P(['🎲 لعبة زي المونوبولي بس مصرية: بترمي النرد، بتلف على محافظات مصر، بتشتري أراضي، بتبني بيوت وفنادق، والكل بيدفعلك إيجار.','🏆 <b>إزاي تكسب؟</b> آخر واحد يفضل مش مفلس هو الكسبان'+(c.gmin?'، ولو الوقت ('+c.gmin+' دقيقة) خلص بيكسب الأغنى':'')+'. الثروة = الكاش + سعر أراضيك + البيوت − الرهن − السلف.','💵 كل لاعب بيبدأ بـ<b>'+c.cash+'</b>، وكل ما تعدّي البداية تاخد <b>'+c.sal+'</b>.','📱 تقدر تلعب أونلاين (كل واحد على موبايله بكود غرفة) أو كلكم على موبايل واحد.'])],
+ ['👋 أهلاً بيك','ده دليل بيشرح «بنك الخربطة» من الأول للآخر. اقلب الصفحات بالأسهم تحت.',P(['🎲 لعبة زي المونوبولي بس مصرية: بترمي النرد، بتلف على محافظات مصر، بتشتري أراضي، بتبني بيوت وفنادق، والكل بيدفعلك إيجار.','🏆 <b>إزاي تكسب؟</b> آخر واحد يفضل مش مفلس هو الكسبان'+(c.gmin?'، ولو الوقت ('+c.gmin+' دقيقة) خلص بيكسب الأغنى':'')+'. الثروة = الكاش + سعر أراضيك + البيوت − الرهن − السلف.','💵 كل لاعب بيبدأ بـ<b>'+c.cash+'</b>، وكل ما تعدّي البداية تاخد <b>'+c.sal+'</b>.','📱 تقدر تلعب أونلاين (كل واحد على موبايله بكود غرفة) أو كلكم على موبايل واحد.','🗺 فيه 4 خرايط تختار منها في إعدادات الغرفة: محافظات مصر، أحياء القاهرة، إسكندرية والساحل، والعالم العربي — كل واحدة بأماكنها وأسعارها.','🏬 سوق العقارات: خانتين على اللوحة، لو وقفت على واحدة تختار أي أرض فاضية في أي حتة وتشتريها بسعرها +25%.'])],
  ['🔄 دورك خطوة بخطوة','',P(['1️⃣ قبل ما ترمي: تقدر تلعب <b>كارت قدرة</b>'+(c.shop?' أو تشتري حاجة من <b>المتجر</b>':'')+'.','2️⃣ اضغط <b>ارمي النرد</b>. لو جالك <b>دوبل</b> (رقمين زي بعض) بتلعب تاني، و3 دوبل ورا بعض = سجن منصور.','3️⃣ القطعة بتتحرك وبتنفّذ الخانة اللي وقفت عليها (تشتري، تدفع إيجار، تسحب كارت…).','4️⃣ بعد الحركة تقدر تبني أو ترهن أو تعمل صفقة، وبعدين <b>✅ إنهاء الدور</b>.','⏱ '+(c.timer?'لو سكتّ '+c.timer+' ثانية الموبايل بيلعب بدالك.':'مفيش تايمر للدور (تقدر تشغّله من الإعدادات).')])],
  ['🏠 الأراضي والإيجار','',P(['🗺 كل لون على اللوحة = محافظة. لما تقف على أرض فاضية تقدر تشتريها'+(c.deal?' أو تسحب <b>ورقة صفقة</b> تغيّر سعرها (خصم أو غلاء)':'')+'، ولو سيبتها '+(c.auc?'بتتعرض في <b>مزاد</b> للكل.':'بتفضل فاضية.'),'💸 لو وقفت على أرض حد تاني بتدفعله <b>إيجار</b>. لو معاه أرضين من نفس المحافظة الإيجار ×1.4، ولو جمع المحافظة كلها الإيجار بيتضاعف.','🏗 لما تجمع محافظة كاملة تقدر تبني <b>بيوت</b> (لحد 4) وبعدها <b>فندق</b>. كل بيت بيعلّي الإيجار جامد، والبيت التاني أغلى من الأول وهكذا. والبناء لازم يبقى بالتساوي على المحافظة.','🚐 <b>المشاريع</b>: قطاع لوحده، إيجاره بيزيد كل ما تجمع منه أكتر.'])],
  ['🎯 الخانات الخاصة','',P(Object.keys(DESC()).map(k=>IC[k]+' <b>'+LB[k]+'</b>: '+DESC()[k]))],
@@ -2539,7 +2726,7 @@ function SETT(){const c=cf(),h=isHost(),sp=c.mode==='spell',q=v=>typeof v==='str
  return `<div class=card><h2>⚙️ قواعد اللعبة ${h?'':'<span class=mut>(صاحب الغرفة بس اللي يغيّرها)</span>'}</h2>
  <div class=sec>🌑 الطور</div>${ch('mode',['normal','spell'],v=>v==='normal'?'🎲 العادي':'🌑 طور التعويذة')}
  ${G('base','📋 الأساسيات','اللوحة · الفلوس · الوقت',
-  L('🗺 حجم اللوحة')+ch('bm',['auto','small','big'],v=>v==='auto'?'تلقائي ('+(S.pl.length>=6?'كبيرة':'صغيرة')+')':v==='small'?'صغيرة · 8 محافظات':'كبيرة · 12 محافظة')
+  (sp?'':L('🗺 الخريطة')+ch('map',Object.keys(MAPS),v=>MAPS[v].n))+L('📐 حجم اللوحة')+ch('bm',['auto','small','big'],v=>v==='auto'?'تلقائي ('+(S.pl.length>=6?'كبيرة':'صغيرة')+')':v==='small'?'صغيرة · 8 محافظات':'كبيرة · 12 محافظة')
   +L('💰 فلوس البداية')+ch('cash',[4000,6000,8000,10000],v=>v)+L('مرتب البداية (كل لفة)')+ch('sal',[800,1000,1200,1500,2000],v=>v)+L('الإيجارات')+ch('rent',[.75,1,1.5,2],v=>'×'+v)
   +L('⏱ تايمر الدور (لو اللاعب سكت الموبايل يلعب بداله)')+ch('timer',[0,30,45,60,90],v=>v?v+' ث':'مقفول')+L('تايمر اللعبة كلها (لما يخلص يكسب الأغنى)')+ch('gmin',[0,30,45,60,90,120],v=>v?v+' د':'مفتوحة ♾')+L('تخلص اللعبة إمتى')+ch('first',[false,true],v=>v?'أول واحد يفلس':'لما يفضل واحد'))}
  ${sp?G('duel','⚔️ الكوابيس والمبارزات',(c.fm==='act'?'🎮 معركة أكشن':'🎭 قراءة الوحش · الوقت '+(c.dt?c.dt+' ث':'بلا حد'))+' · '+({easy:'سهلة',normal:'عادية',hard:'صعبة'})[c.diff||'normal'],
@@ -2549,7 +2736,7 @@ function SETT(){const c=cf(),h=isHost(),sp=c.mode==='spell',q=v=>typeof v==='str
  ${sp?G('rank','👑 الرتب والقدرات','قدرة المتسامي '+(c.tra?'شغّالة':'مقفولة'),L('✨ قدرة المتسامي (قدرة جديدة من الجانب، مرة كل 4 جولات)')+ch('tra',[false,true],on)+L('👻 الأصداء')+ch('echo',[true,false],on)):''}
  ${G('sys','🎯 أنظمة إضافية','المتجر · الهدنة · المهام'+(sp?'':' · الأدوار'),
   L('🏪 المتجر والنقط')+ch('shop',[true,false],on)+L('🕊 الهدنة بين اللاعبين')+ch('pact',[true,false],v=>v?'شغّالة':'مقفولة')+L('🤫 مهمة سرية لكل لاعب (+2500 لو حققها)')+ch('miss',[true,false],v=>v?'شغّالة':'مقفولة')
-  +(sp?'':L('🎭 أدوار عشوائية بقدرات')+ch('roles',[true,false],on)+L('🌪 أحداث الخربطة كل جولة')+ch('chaos',[true,false],on))+L('🎁 كارت قدرة في البداية')+ch('scard',[true,false],on))}
+  +(sp?'':L('🎭 أدوار عشوائية بقدرات')+ch('roles',[true,false],on)+L('🌪 أحداث الخربطة كل جولة')+ch('chaos',[true,false],on))+L('🎁 كارت قدرة في البداية')+ch('scard',[true,false],on)+L('💬 شات بين اللاعبين (أونلاين بس، منفصل عن كلام الملك)')+ch('pchat',[false,true],on))}
  ${G('eco','💰 الفلوس والأزمات','المزاد · السلف · الغلا',
   L('🔨 أراضي اللي يفلس للبنك تتباع في مزاد')+ch('auc',[true,false],on)+L('لو حد ساب خانة تتعرض في مزاد')+ch('auc2',[false,true],on)+L('🤝 التبادل')+ch('trade',[true,false],on)+L('🏦 السلف')+ch('loan',[true,false],on)+L('🏠 الرهن')+ch('mort',[true,false],on)+L('🃏 ورق الصفقة (لو سحبتها لازم تشتري)')+ch('deal',[true,false],on)
   +L('🤝 مساعدة المتأخر: أفقر لاعب ياخد +25% من مرتب البداية')+ch('cu',[false,true],v=>v?'شغّالة':'مقفولة')+L('📈 الغلا: بعد جولة 12 كل 4 جولات الإيجار +20% (لحد ×3) والمرتب −10% (لحد النص)')+ch('infl',[true,false],on))}
@@ -2567,13 +2754,13 @@ function LOBBY(){const h=isHost();
 function cp(){try{navigator.clipboard.writeText(code);toast('اتنسخ ✅')}catch(e){toast(code)}}
 function HOME(){let sv='';try{const v=JSON.parse(localStorage.getItem('bksave')||'null');if(v&&v.S&&v.S.phase==='play')sv+=`<button class="b g w" onclick="resume()">▶ كمّل اللعبة الأونلاين المحفوظة (${v.code})</button>`;const l=JSON.parse(localStorage.getItem('bklocal')||'null');if(l&&l.phase==='play')sv+=`<button class="b g w" onclick="localResume()">▶ كمّل اللعبة اللي على الجهاز (جولة ${l.round})</button>`}catch(e){}
  let nm='';try{nm=localStorage.getItem('bknm')||'';const j=JSON.parse(localStorage.getItem('bkjoin')||'null');if(j&&j.code)sv=`<button class="b w" onclick="rejoin()">▶ ارجع لغرفة ${j.code} (${j.name})</button>`+sv}catch(e){}
- const sp=PF.gm==='spell';return `<div class=modes><button class="${sp?'':'on'}" onclick="setPF('gm','normal')">🎲 العادي</button><button class="${sp?'on':''}" onclick="setPF('gm','spell')">🌑 طور التعويذة</button></div>${sp?'':`<button class="b g w skinb" onclick="setPF('skin',PF.skin==='neo'?'classic':'neo')">${PF.skin==='neo'?'🎨 رجّع التصميم الكلاسيكي':'✨ جرّب التصميم الجديد'}</button>`}<div class=logo>${sp?'طور التعويذة':PF.skin==='neo'?'بنك الخربطة':'🏦 بنك الخربطة'}</div><p class="mut sub">${sp?'اختارتك التعويذة. احتلّ أطلال عالم الأحلام، وابنِ قلاعك، واحذر البحر المظلم.':'مونوبولي على الطريقة المصرية — نرد، محافظات، بيوت، وكروت مصايب'}</p>
+ const sp=PF.gm==='spell';return `<div class=modes><button class="${sp?'':'on'}" onclick="setPF('gm','normal')">🎲 العادي</button><button class="${sp?'on':''}" onclick="setPF('gm','spell')">🌑 طور التعويذة</button></div>${sp?'':`<button class="b g w skinb" onclick="setPF('skin',PF.skin==='v3'?'classic':'v3')">${PF.skin==='v3'?'🎨 رجّع التصميم القديم':'✨ التصميم الجديد'}</button>`}<div class=logo>${sp?'طور التعويذة':NEO()?'بنك الخربطة':'🏦 بنك الخربطة'}</div><p class="mut sub">${sp?'اختارتك التعويذة. احتلّ أطلال عالم الأحلام، وابنِ قلاعك، واحذر البحر المظلم.':'مونوبولي على الطريقة المصرية — نرد، محافظات، بيوت، وكروت مصايب'}</p>
  <div class=card><h2>🌐 أونلاين مع صحابك</h2><input id=nm placeholder="اسمك" maxlength=12 value="${nm}"><button class="b w" onclick="create()">اعمل غرفة جديدة</button><div class=row2><input id=cd placeholder="كود الغرفة" autocapitalize=characters autocomplete=off><button class="b g" onclick="join()">ادخل</button></div></div>
  <div class=card><h2>📱 كلكم على موبايل واحد</h2><input id=lp placeholder="الأسماء بفاصلة: أحمد، سارة، علي"><button class="b g w" onclick="localStart()">ابدأ على الجهاز ده</button></div>
  ${sv}<button class="b g w" onclick="MN='guide';GP=-1;render()">📕 ${PF.gm==='spell'?'دليل التعويذة':'دليل اللعبة'}</button><button class="b g w" onclick="MN='prefs';render()">⚙️ إعدادات الجهاز</button>${MN==='prefs'?PREFS():MN==='guide'?GUIDE():''}`}
 function END(){const r=S.pl.map((p,i)=>[p,val(S,i),i]).sort((a,b)=>(b[2]===S.win)-(a[2]===S.win)||(a[0].out-b[0].out)||(b[1]-a[1]));
  return `${S.endWhy==='king'?`<div class=logo style="margin-top:30px">👑 ${KGN} انتصر</div><p class="mut sub">أغلق دفتره عليكم جميعًا… لا فائز هذه المرة.</p>`:`<div class=logo style="margin-top:30px">🏆 ${r[0][0].name} كسب!</div>`}${S.endWhy==='sov'?'<p class="mut sub">👑 فرض سيادته على عالم الأحلام: متسامي ومعاه 3 قلاع عظمى</p>':''}${S.endWhy==='time'?'<p class="mut sub">⏳ الوقت خلص: الكسبان هو الأغنى</p>':''}<p class="mut sub">${S.round} جولة · ${clockTxt().replace('⏳','⏱')}</p><div class="card endc">${r.map((x,k)=>`<div class=pl><span class=ipk><span class=lks>${SHP(x[0].ic,colOf(x[2]))}</span>${k+1}. ${x[0].name}${x[0].out?' <span class=mut>(خرج)</span>':''}</span><b>${fmt(x[1])}</b></div>`).join('')}</div><button class="b w" onclick="try{localStorage.removeItem('bklocal')}catch(e){};location.reload()">لعبة جديدة</button>`}
-function render(){syncBoard();try{kmSync();setTimeout(kchUpd,0)}catch(e){}if(S&&S.phase==='play'&&S.kg&&S.kg.intro&&S.round===S.kg.start&&typeof KGX!=='undefined')setTimeout(()=>{if(S&&S.kg&&S.kg.intro)KGX.intro(S.kg.intro)},450);const A=$('app'),R=document.documentElement;const MD=S&&S.cfg?(S.cfg.mode||'normal'):(PF.gm||'normal');R.dataset.mode=MD;R.dataset.night=S&&S.phase==='play'&&S.night?'1':'0';R.dataset.theme=PF.skin==='neo'||MD==='spell'?'dark':PF.theme;R.dataset.skin=PF.skin==='neo'||MD==='spell'?'neo':'classic';R.classList.toggle('lite',!!PF.lite);R.dataset.big=PF.big?'1':'0';
+function render(){syncBoard();try{kmSync();setTimeout(kchUpd,0);setTimeout(pcUpd,0)}catch(e){}if(S&&S.phase==='play'&&S.kg&&S.kg.intro&&S.round===S.kg.start&&typeof KGX!=='undefined')setTimeout(()=>{if(S&&S.kg&&S.kg.intro)KGX.intro(S.kg.intro)},450);const A=$('app'),R=document.documentElement;const MD=S&&S.cfg?(S.cfg.mode||'normal'):(PF.gm||'normal');R.dataset.mode=MD;R.dataset.night=S&&S.phase==='play'&&S.night?'1':'0';R.dataset.theme=NEO()||MD==='spell'?'dark':PF.theme;R.dataset.skin=NEO()||MD==='spell'?'neo':'classic';R.dataset.v3=PF.skin==='v3'&&MD!=='spell'?'1':'0';R.classList.toggle('lite',!!PF.lite);R.dataset.big=PF.big?'1':'0';
  if(S&&S.phase==='play'&&S.en!==LASTEN){const pr=PREV;PREV=S;LASTEN=S.en;if(pr&&pr.phase==='play'&&PF.anim!=='off'){if(S.dice&&(!pr.dice||pr.dice.n!==S.dice.n))DHIDE=1;if(S.mv2&&S.mv2.n>0)HP[S.mv2.p]=S.mv2.f}fx(pr,S);onTurnChange()}
  if(!S){A.className='home';A.innerHTML=HOME();return}
  if(S.phase==='lobby'){A.className='home';const x=LOBBY()+(MN==='prefs'?PREFS():'');A.innerHTML=SPON()?spx(x):x;return}
@@ -2684,6 +2871,7 @@ function autoAct(){if(S.enc){const e=S.enc;if(e.step==='arena'&&e.k==='kg'){cons
  if(S.stage==='move'&&txBot(p,S.turn))return true;
  if(S.stage==='move'&&aaBot(p,S.turn))return true;
  if(S.stage==='move'&&kgCan(S,S.turn)&&Math.random()<.55){hostApply(p.id,{a:'kc',en:S.en});return true}
+ if(S.stage==='mkt'){const b=mktBot(S,S.turn);hostApply(p.id,b>=0?{a:'mk',i:b,en:S.en}:{a:'mkx',en:S.en});return true}
  const a=S.stage==='move'?'r':S.stage==='buy'?(S.pend&&S.pend.m!==null?'y':'k'):S.stage==='after'?'e':S.stage==='jail'?'jr':null;if(a){hostApply(p.id,{a,en:S.en});return true}return false}
 function hostBeat(){if(!HOST||!S)return;const now=Date.now();
  OFFL=S.pl.filter(p=>!p.out&&p.id!==me&&now-(LS[p.id]||HSTART)>15000).map(p=>p.id);
